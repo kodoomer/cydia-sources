@@ -5,6 +5,7 @@ import debian_repo
 import os
 import itertools
 import time
+import sys
 
 
 def get_wayback(func):
@@ -42,8 +43,8 @@ def get_path(path, distribution, component, architecture, file):
         path = os.path.join(os.path.join(path, 'dists'), distribution)
         if component:
             path = os.path.join(path, component)
-    if architecture:
-        path = os.path.join(path, 'binary-' + architecture)
+        if architecture:
+            path = os.path.join(path, 'binary-' + architecture)
     if not os.path.exists(path):
         os.makedirs(path)
     return os.path.join(path, file)
@@ -82,11 +83,20 @@ def archive(repo, folder, dist=None, component=None, arch=None, has_icon=False):
         if not os.path.exists(os.path.dirname(path)):
             os.makedirs(os.path.dirname(path))
         if not os.path.exists(path):
-            deb = requests.get(debian_repo.urljoin(repo, pkg['Filename'].strip('./')), stream=True)
-            with open(path, 'wb') as file:
-                for chunk in deb.iter_content(2048):
-                    file.write(chunk)
+            try:
+                deb = requests.get(debian_repo.urljoin(repo, pkg['Filename'].strip('./')), stream=True)
+                with open(path, 'wb') as file:
+                    for chunk in deb.iter_content(2048):
+                        file.write(chunk)
+            except (ConnectionError, KeyboardInterrupt, requests.RequestException) as e:
+                if os.path.exists(path):
+                    os.unlink(path)
+                print(os.path.basename(path), 'failed')
+                print(repr(e))
+                if isinstance(e, KeyboardInterrupt):
+                    raise e
+                continue
         
     
-# saurik, akema, hackyouuriphone, maxine
-archive('https://hyi.cydia.litten.ca/', 'hyi.cydia.litten.ca', None, None, None, True)
+# archive('https://hyi.cydia.litten.ca/', 'hyi.cydia.litten.ca', None, None, 'iphoneos-arm', True)
+archive(*sys.argv[1:])

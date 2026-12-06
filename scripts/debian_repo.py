@@ -17,25 +17,31 @@ def fetch(url):
     ]:
         print('trying', url + ext)
         r = requests.get(url + ext)
-        if r.status_code == 404:
+        if r.status_code == 404 or r.headers['Content-Type'] == 'text/html':
             continue
-        return dec(r.content).decode()
+        r = dec(r.content)
+        return r.decode(errors='replace')
     raise Exception('file not found / unknown compression') 
 
 
 def parse(data):
     result = {}
     for i in data.splitlines():
-        if i.startswith(' '):
-            continue
-        if not i:
-            continue
-        key, val = i.split(': ', 1)
-        if key in ['Components', 'Architectures']:
-            val = val.split()
-        if key in ['Tag', 'Depends', 'Conflicts', 'Replaces', 'Provides', 'Author']:
-            val = val.split(', ')
-        result[key] = val
+        try:
+            if i.startswith(' ') or i.startswith('\t'):
+                continue
+            if not i:
+                continue
+            key, val = i.split(':', 1)
+            val = val.strip()
+            if key in ['Components', 'Architectures']:
+                val = val.split()
+            if key in ['Tag', 'Depends', 'Conflicts', 'Replaces', 'Provides', 'Author']:
+                val = val.split(', ')
+            result[key] = val
+        except Exception as e:
+            print(i)
+            raise e
     return result
 
 
@@ -44,15 +50,15 @@ def get_url(url, distribution=None, component=None, architecture=None, file=None
         url = urljoin(urljoin(url, 'dists'), distribution)
         if component:
             url = urljoin(url, component)
-    if architecture:
-        url = urljoin(url, 'binary-' + architecture)
+        if architecture:
+            url = urljoin(url, 'binary-' + architecture)
     if file:
         url = urljoin(url, file)
     return url
 
 
 def release(url, distribution=None):
-    url = get_url(url, distribution, 'Release')
+    url = get_url(url, distribution, None, None, 'Release')
     r = fetch(url)
     return r
 
