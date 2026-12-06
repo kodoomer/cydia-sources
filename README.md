@@ -14,6 +14,7 @@ Currently available:
 
 Currently archiving:
 - cydia.akemi.ai
+- hyi.cydia.litten.ca
 - apt.thebigboss.org
 - modmyi.saurik.com
 
