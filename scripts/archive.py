@@ -98,5 +98,4 @@ def archive(repo, folder, dist=None, component=None, arch=None, has_icon=False):
                 continue
         
     
-# archive('https://hyi.cydia.litten.ca/', 'hyi.cydia.litten.ca', None, None, 'iphoneos-arm', True)
 archive(*sys.argv[1:])

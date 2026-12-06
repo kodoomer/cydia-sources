@@ -1,0 +1,8 @@
+Origin: bag.xml's repo
+Label: bag.xml's repo
+Suite: stable
+Version: 2.0
+Codename: ios
+Architectures: iphoneos-arm
+Components: main
+Description: fuck around and find out

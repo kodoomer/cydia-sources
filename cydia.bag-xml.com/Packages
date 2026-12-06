@@ -1,0 +1,298 @@
+Package: bag.skyglow.bluetweety
+Version: 1.0
+Architecture: iphoneos-arm
+Maintainer: Requis, bag.xml
+Installed-Size: 948
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader
+Filename: debs/bag.skyglow.bluetweety_1.0_iphoneos-arm.deb
+Size: 111032
+MD5sum: 1cceaaf3513cd90152e11a63b8778fb9
+SHA1: 4f60afe58947cc43b7240a254eb331ff5e67c583
+SHA256: 89aa0f564f51e62a12b0815497d02c239b461692a90a0a96b372721fa2344b87
+Section: Tweaks
+Description: Fix the iOS integration with Twitter across the system, as well as the Twitter app.
+Author: Requis, bag.xml
+Depiction: http://cydia.skyglow.es/depictions/bag.skyglow.bluetweety/depictions/index.html
+Icon: file:///Library/Application%20Support/bag.skyglow.bluetweety/BlueTweety-Icon.png
+Name: BlueTweety
+
+Package: bag.xml.alienbluebutgood
+Version: 1.0-1+debug
+Architecture: iphoneos-arm
+Maintainer: bag.xml
+Installed-Size: 136
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 6.0)
+Filename: debs/bag.xml.alienbluebutgood_1.0-1+debug_iphoneos-arm.deb
+Size: 5188
+MD5sum: b47b3f6228bc46ff3f4ec3f3d2a14550
+SHA1: 1e86de9790236aef693f0520a3da5a7a25ba34f2
+SHA256: 3986d46edcfc99419dcf1bd1db42d616657bc0e6ea06c9e85ad7a8de67b7b436
+Section: Tweaks
+Description: Fixes Alien Blue's media URL load failures. Alien Blue is failing to load certain thumbnails and images for a few years now. Clicking on an image post usually results in showing a broken reddit webpage web view, which is abnormal. So I fixed it.
+Author: bag.xml
+Name: ABMediaFixer
+
+Package: bag.xml.alienbluebutgood
+Version: 1.0-6+debug
+Architecture: iphoneos-arm
+Maintainer: bag.xml
+Installed-Size: 136
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 6.0)
+Filename: debs/bag.xml.alienbluebutgood_1.0-6+debug_iphoneos-arm.deb
+Size: 5346
+MD5sum: a331ac8b66b4279e9f4ec72e3536c0bb
+SHA1: 5a456e2d27f0d7bbf5d659047a19a025bb109f82
+SHA256: 6d7e077ba29857ffc6ba3eda2bd22ec32e3256e0c06247cf539a870b37737f58
+Section: Tweaks
+Description: Fixes Alien Blue's media URL load failures. Alien Blue is failing to load certain thumbnails and images for a few years now. Clicking on an image post usually results in showing a broken reddit webpage web view, which is abnormal. So I fixed it.
+Author: bag.xml
+Name: ABMediaFixer
+
+Package: bag.xml.alienbluebutgood
+Version: 1.0.1-1+debug
+Architecture: iphoneos-arm
+Maintainer: bag.xml
+Installed-Size: 72
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 5.0)
+Filename: debs/bag.xml.alienbluebutgood_1.0.1-1+debug_iphoneos-arm.deb
+Size: 3760
+MD5sum: 50583c196008fc18c954921759200e19
+SHA1: a597851962456fb0066cf7943cdc98f37bd57d36
+SHA256: a55794310fb75b1d07a4e0ef88bf5f4b581e4f4954de06b879cad846b740c2dd
+Section: Tweaks
+Description: Fixes Alien Blue's media URL load failures. Alien Blue is failing to load certain thumbnails and images for a few years now. Clicking on an image post usually results in showing a broken reddit webpage web view, which is abnormal. So I fixed it.
+Author: bag.xml
+Name: ABMediaFixer
+
+Package: bag.xml.alienbluebutgood
+Version: 1.1-1+debug
+Architecture: iphoneos-arm
+Maintainer: bag.xml
+Installed-Size: 72
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 5.0)
+Filename: debs/bag.xml.alienbluebutgood_1.1-1+debug_iphoneos-arm.deb
+Size: 3846
+MD5sum: b7415265cac2f4a01cd0bafc879b89b4
+SHA1: e6df7c53ae5d5f7b593ceae2c72782236dae251d
+SHA256: 588a23f5398378f14d19d633f45507ccb72c41745446b53c5eb58b06f46db561
+Section: Tweaks
+Description: Fixes Alien Blue's media URL load failures. Alien Blue is failing to load certain thumbnails and images for a few years now. Clicking on an image post usually results in showing a broken reddit webpage web view, which is abnormal. So I fixed it. UPDATE 1.1: Added iPad Support (Alien Blue HD)
+Author: bag.xml
+Name: AB Media Fixer
+
+Package: bag.xml.discord
+Version: 0.9.0
+Architecture: iphoneos-arm
+Maintainer: Requis, bag.xml
+Filename: debs/Discord-Classic-RC1.deb
+Size: 10933972
+MD5sum: a1761a84424549a60d136417f8590df9
+SHA1: 22b7414f9284de126670898d690aeecfd7b6b42c
+SHA256: 4e7211123ada06de5e58f3582e4190473f54d9528caae1b96a941342b6ef9413
+Section: Social
+Description: A beautiful and lightweight Discord client made for iOS 5-6
+Author: Requis, bag.xml
+Depiction: http://cydia.skyglow.es/depictions/bag.xml.discord/depictions/index.html
+Icon: file:///Library/Application%20Support/bag.xml.discord/Discord-Classic-Icon.png
+Name: Discord Classic
+
+Package: bag.xml.tuberepair
+Version: 1.1-Beta-2
+Architecture: iphoneos-arm
+Maintainer: bag.xml, Requis
+Installed-Size: 216
+Depends: mobilesubstrate, preferenceloader
+Filename: debs/bag.xml.tuberepair_1.1-Beta-2_iphoneos-arm.deb
+Size: 101918
+MD5sum: 0a0b6a1a538c9aa369ef905fc6d1eb68
+SHA1: 2ccb6f9877e86a38c59b55c97f529beb37ebe866
+SHA256: a0728c4753df3625d847ba79c5128123020698f5c22f1890a2eb1b9da659727e
+Section: Tweaks
+Description: TubeRepair is a tweak that redirects YouTube API traffic from the classic YouTube app, and the App Store YouTube app to a designated custom server. You could also just say that it fixes both applications. For assistance refer to the guide (https://tuberepair.bag-xml.com/guide/)
+Author: bag.xml, Requis
+Depiction: https://cydia.skyglow.es/depictions/com.skyglow.tuberepair/depictions/index.html
+Icon: file:///Library/Application%20Support/bag.xml.tuberepair/TubeRepair-Icon.png
+Name: TubeRepair [BETA]
+
+Package: bag.xml.tuberepair
+Version: 1.2-Beta-1
+Architecture: iphoneos-arm
+Maintainer: bag.xml, Requis
+Installed-Size: 216
+Depends: mobilesubstrate, preferenceloader
+Filename: debs/bag.xml.tuberepair_1.2-Beta-1_iphoneos-arm.deb
+Size: 97368
+MD5sum: 9838724bcbd0d04e44a62c31baf2f182
+SHA1: af42f56aab86f98fad9b4a8503808a4490db7e0e
+SHA256: cad60e92e89b067cc8c605c3975210122a2129ccab907244d298cdd02da962dd
+Section: Tweaks
+Description: TubeRepair is a tweak that redirects YouTube API traffic from the classic YouTube app, and the App Store YouTube app to a designated custom server. You could also just say that it fixes both applications. For assistance refer to the guide (https://tuberepair.bag-xml.com/guide/)
+Author: bag.xml, Requis
+Depiction: http://cydia.skyglow.es/depictions/com.skyglow.tuberepair/depictions/index.html
+Icon: file:///Library/Application%20Support/bag.xml.tuberepair/TubeRepair-Icon.png
+Name: TubeRepair [BETA]
+
+Package: bag.xml.tumblere
+Version: 1.0-6+debug
+Architecture: iphoneos-arm
+Maintainer: bag.xml
+Installed-Size: 136
+Depends: mobilesubstrate (>= 0.9.5000)
+Filename: debs/bag.xml.tumblere_1.0-6+debug_iphoneos-arm.deb
+Size: 4960
+MD5sum: 19d0cd980db549039ce313715ad87fe2
+SHA1: 6e840c72830fc63987e8860554a39fcfef985a3a
+SHA256: 3230e5763d16821b6000ea6a38fa3ab4ebe5445e05be587a3a8bd1773d217e91
+Section: Tweaks
+Description: Holy Tumblr fix, fixes the app by patching SSL and re-routing HTTP to HTTPS. Works best on Tumblr version 3.4.3!
+Author: bag.xml
+Name: Tumblere
+
+Package: bag.xml.vineredirect
+Version: 1.0-6+debug
+Architecture: iphoneos-arm
+Maintainer: bag.xml
+Installed-Size: 296
+Depends: mobilesubstrate, preferenceloader
+Filename: debs/bag.xml.vineredirect_1.0-6+debug_iphoneos-arm.deb
+Size: 21844
+MD5sum: d5f2aa5779921172d90b0182aa71e467
+SHA1: 28cbf001773184bbf558cc37793714ce36465b79
+SHA256: cb84d7c865b64b4138e0b98138befd5c69d086dbf3ebfeaf3f0b90d1d992b8f9
+Section: Tweaks
+Description: Allows you to redirect Vine's apiary traffic to a custom URL
+Author: bag.xml
+Name: VineRedirect
+
+Package: bag.xml.vineredirect
+Version: 2.0-4+debug
+Architecture: iphoneos-arm
+Maintainer: bag.xml
+Installed-Size: 360
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader, firmware (>= 6.0)
+Filename: debs/bag.xml.vineredirect_2.0-4+debug_iphoneos-arm.deb
+Size: 26410
+MD5sum: 86f9f61a3638c44cb1cd3f65d6c35cf8
+SHA1: 1330a044ac80418b7507ff824e8fb73eeb0e1aa7
+SHA256: bab807d59134ca43ff6019d0a3a092bbecda17552ff5d1b0f4de1c024856c9fe
+Section: Tweaks
+Description: Allows you to redirect Vine's apiary traffic to a custom URL. UPDATE 2.0: Added a few refinements.
+Author: bag.xml
+Name: VineRedirect
+
+Package: com.bagxml.storelayoutsfix
+Version: 1.0-3+debug
+Architecture: iphoneos-arm
+Maintainer: bag.xml
+Installed-Size: 76
+Depends: mobilesubstrate, firmware(<==6)
+Filename: debs/com.bagxml.storelayoutsfix_1.0-3+debug_iphoneos-arm.deb
+Size: 6250
+MD5sum: 9d3e9ea60a02813ff706c53f6ffc89c4
+SHA1: 1faa80c6e802c57f923b723036605d8cc6ac2287
+SHA256: fd0a5835ba882d7333259ccc94b8a0bb4d37f222bed5618726dfb63ffc027a6f
+Section: Tweaks
+Description: This tweak fixes current layout problems with the iTunes Store, and any other app that depends on it. Mostly used on iOS 6, can also fix iOS 6 era Podcasts and iBooks running on 7.x.
+Author: bag.xml, Requis
+Name: StoreLayoutsFix [BETA]
+
+Package: com.daph357.1984
+Version: 1.0-6+debug
+Architecture: iphoneos-arm
+Maintainer: Daphne
+Installed-Size: 152
+Depends: mobilesubstrate (>= 0.9.5000)
+Filename: debs/com.daph357.1984_1.0-6+debug_iphoneos-arm.deb
+Size: 2894
+MD5sum: a486350dfe69d270a6203e15a5212007
+SHA1: a715af082b282f5845c79e066a7d2e05ecf0c101
+SHA256: b50ddd73be9792457fc35b0a744226b71eda076675b1ee839111b2533fef4aaf
+Section: Tweaks
+Description: THIS TWEAK IS A JOKE AND WILL LEGITEMATLY BRICK YOUR DEVICE. DO NOT INSTALL IT IF YOU DON'T KNOW WHAT YOURE DOING! This tweak is the perfect iOS install cleaner. Forget iCleaner pro, or whatever else is out there, this tweak just does it right! What it does is that it deletes system files to speed up your system, these being: Keybags, lockdowns, and of course, all your applications! Have fun! (I do not take any responsibility for bricked iOS devices, I warned you before you installed this.)
+Author: Daphne
+Name: SystemAid
+
+Package: com.obscure.earthx
+Version: 1.0
+Architecture: iphoneos-arm
+Maintainer: Requis (ObscureMosquito)
+Installed-Size: 200
+Depends: mobilesubstrate (>= 0.9.5000)
+Filename: debs/com.obscure.earthx_1.0_iphoneos-arm.deb
+Size: 3824
+MD5sum: a2ac3f05984fd272ce59b9cf832f76c8
+SHA1: b32bbf7e78a53e9666236308efbfa44681c8f215
+SHA256: 95afed7cedfc1de37ff0839a65a7e1c3da16674460dad3f376e72814a2f15e51
+Section: Tweaks
+Description: Enjoy Google Earth again with this small tweak!, just install it, and Google Earth will  work again. (Only tested on iOS 6)
+Author: Requis (ObscureMosquito)
+Name: EarthX
+
+Package: com.skyglow.itunesstorex
+Version: 3.2
+Architecture: iphoneos-arm
+Maintainer: Requis, Bag.xml
+Installed-Size: 312
+Depends: mobilesubstrate, firmware(<==7.9)
+Filename: debs/com.skyglow.itunesstorex_3.2_iphoneos-arm.deb
+Size: 108400
+MD5sum: 119e8183a48268f6920cfc3b0a8df212
+SHA1: 6b411c683fba5f6b3278a9aae28d956465bc32ba
+SHA256: 946952cc2bcc33ddd512dc5bbcfc0755c3ccd975cdd7f0a2c4384d9a4589cdcc
+Section: Tweaks
+Description: This tweak fixes any storefront. It fixes every app's connection issues with the iTunes Store, as of recent changes made by Apple, this tweak does not allow to download apps.
+Author: Requis, Bag.xml
+Depiction: http://cydia.skyglow.es/depictions/com.skyglow.itunesstorex/depictions/index.html
+Icon: file:///Library/Application%20Support/com.skyglow.itunesstorex/iTunesStoreX-Icon.png
+Name: iTunesStoreX
+
+Package: com.skyglow.mapsx
+Version: 1.0
+Architecture: iphoneos-arm
+Maintainer: Requis
+Installed-Size: 56
+Depends: mobilesubstrate (>= 0.9.5000)
+Filename: debs/com.skyglow.mapsx_1.0_iphoneos-arm.deb
+Size: 3048
+MD5sum: b48722ebe498e0bb490b2ec613850715
+SHA1: 11aa84cf9e21e7623bdfbe4295407e88731e42bd
+SHA256: 5369ae00bffe8ff93c40fdd0e222a2ae2512ad228fb12b428d891eee1ffb8c6b
+Section: Tweaks
+Description: This tweak fixes Apple Maps and any MapView in the system (asking Siri for location...) by redirecting various dead URL's, this only works because Apple decided to lift their tile server restriction, so enjoy it will it lasts! (Currently hybrid nor satellite view works) PLEASE REBOOT AFTER INSTALLING
+Author: Requis
+Name: MapsX
+
+Package: com.skyglow.mapsx
+Version: 1.1
+Architecture: iphoneos-arm
+Maintainer: Requis
+Installed-Size: 200
+Depends: mobilesubstrate (>= 0.9.5000)
+Filename: debs/com.skyglow.mapsx_1.1_iphoneos-arm.deb
+Size: 4646
+MD5sum: 6a7b45ea4f7537614abc943dcd87b9d8
+SHA1: 6172f3299bac611a81ef2243ed5d19fb5abdb024
+SHA256: 3c6ae0e1b99a5df89fe20e1f1fc1de615fefc21894be3179c3516c82e91a3fd7
+Section: Tweaks
+Description: This tweak fixes Apple Maps and any MapView in the system (asking Siri for location...) by redirecting various dead URL's, this only works because Apple decided to lift their tile server restriction, so enjoy it will it lasts! (Currently hybrid nor satellite view works) PLEASE REBOOT AFTER INSTALLING
+Author: Requis
+Name: MapsX
+
+Package: com.skyglow.mapsx
+Version: 2.0
+Architecture: iphoneos-arm
+Maintainer: Requis
+Installed-Size: 304
+Depends: mobilesubstrate (>= 0.9.5000)
+Filename: debs/com.skyglow.mapsx_2.0_iphoneos-arm.deb
+Size: 110736
+MD5sum: 8b40111dacc1b363d87a59b05abb9d1b
+SHA1: 4bd1cd04b07e66c3dd5c2654826d0d1c7056c770
+SHA256: e961e45c5d43722ce373206de6cc30ba8e5a1c3fc6ade0831b7e4576bf009c6d
+Section: Tweaks
+Description: This tweak fixes Apple Maps and any MapView in the system (asking Siri for location...) by redirecting various dead URI.
+Author: Requis
+Depiction: http://cydia.skyglow.es/depictions/com.skyglow.mapsx/depictions/index.html
+Icon: file:///Library/Application%20Support/com.skyglow.mapsx/MapsX-Icon.png
+Name: MapsX
+

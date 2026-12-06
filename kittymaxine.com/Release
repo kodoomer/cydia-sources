@@ -1,0 +1,8 @@
+Origin: Maxine's Repo
+Label: Maxine's Repo
+Icon: https://kittymaxine.com/repo/CydiaIcon.png
+Suite: stable
+Codename: ios
+Architectures: iphoneos-arm iphoneos-arm64
+Components: main
+Description: Maxine's super awesome repo
