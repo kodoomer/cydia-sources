@@ -1,0 +1,2649 @@
+Package: 3proxy
+Version: 0.5.3k-1
+Architecture: darwin-arm
+Maintainer: Jay Freeman (saurik) <saurik@saurik.com>
+Installed-Size: 1164
+Filename: debs/3proxy_0.5.3k-1_darwin-arm.deb
+Size: 397486
+MD5sum: 184d53bf3b3a421c5aa2f14003fd4397
+Section: Networking
+Priority: optional
+Homepage: http://3proxy.ru/download/
+Description: tiny free proxy server
+Name: 3proxy
+Tag: purpose::daemon, role::hacker
+
+Package: adv-cmds
+Version: 118-7
+Architecture: darwin-arm
+Maintainer: Jay Freeman (saurik) <saurik@saurik.com>
+Installed-Size: 188
+Filename: debs/adv-cmds_118-7_darwin-arm.deb
+Size: 39732
+MD5sum: 7e793ede23b2eb136a4966e98e7cfd47
+Section: Administration
+Priority: important
+Description: finger, fingerd, last, lsvfs, md, ps
+Tag: purpose::console, role::hacker
+
+Package: apptapptools
+Version: 1.0.2422-6
+Architecture: darwin-arm
+Maintainer: Jay Freeman (saurik) <saurik@saurik.com>
+Installed-Size: 64
+Filename: debs/apptapptools_1.0.2422-6_darwin-arm.deb
+Size: 7348
+MD5sum: 56c9110e4e70e42622f06642ee0f7c72
+Section: Packaging
+Priority: optional
+Description: command line utilities for AppTapp
+Name: AppTapp Tools
+Tag: purpose::console, role::hacker
+
+Package: apr
+Version: 1.2.12-9
+Architecture: darwin-arm
+Maintainer: Jay Freeman (saurik) <saurik@saurik.com>
+Installed-Size: 912
+Filename: debs/apr_1.2.12-9_darwin-arm.deb
+Size: 218556
+MD5sum: d5e0e925649f4a00396616a50175faed
+Section: Development
+Priority: optional
+Description: platform abstraction library from Apache
+Name: APR
+Tag: purpose::library, role::developer
+
+Package: apr-util
+Version: 1.2.12-10
+Architecture: darwin-arm
+Maintainer: Jay Freeman (saurik) <saurik@saurik.com>
+Installed-Size: 432
+Depends: apr, berkeleydb, expat, sqlite3
+Filename: debs/apr-util_1.2.12-10_darwin-arm.deb
+Size: 99990
+MD5sum: 0eb487c3bdc2260821b1bdccaf7e6472
+Section: Development
+Priority: standard
+Description: data structures and utilities for Apache APR
+Name: APR-util
+Tag: purpose::library, role::developer
+
+Package: apt
+Version: 0.6.46.4-0.1-26
+Architecture: darwin-arm
+Essential: yes
+Maintainer: Jay Freeman (saurik) <saurik@saurik.com>
+Installed-Size: 2852
+Depends: berkeleydb, bzip2, diffutils, dpkg, gnupg, gzip
+Filename: debs/apt_0.6.46.4-0.1-26_darwin-arm.deb
+Size: 1065046
+MD5sum: 7a6cf33cd7d669469d1a9ff1dfd7f315
+Section: Packaging
+Priority: required
+Description: advanced packaging tool from Debian
+Name: APT
+Tag: purpose::console, purpose::library, role::hacker
+
+Package: aptitude
+Version: 0.4.4-1
+Architecture: darwin-arm
+Maintainer: Jay Freeman (saurik) <saurik@saurik.com>
+Installed-Size: 4016
+Depends: apt, gettext, libsigc++, ncurses (>= 5.6-9)
+Filename: debs/aptitude_0.4.4-1_darwin-arm.deb
+Size: 1709176
+MD5sum: c902ed2722c5881b19be67e3f9f1b6fe
+Section: Packaging
+Priority: optional
+Description: advanced command-line APT frontend
+Name: Aptitude
+Tag: purpose::console, role::hacker
+
+Package: aspell
+Version: 0.60.6-1
+Architecture: darwin-arm
+Maintainer: Jay Freeman (saurik) <saurik@saurik.com>
+Installed-Size: 4592
+Filename: debs/aspell_0.60.6-1_darwin-arm.deb
+Size: 1061732
+MD5sum: c37e1602836cf4354ed4bd00497a0339
+Section: Utilities
+Priority: optional
+Description: command line spell checking engine
+Name: Aspell
+Tag: purpose::console, role::hacker
+
+Package: autossh
+Version: 1.4a-3
+Architecture: darwin-arm
+Maintainer: Jay Freeman (saurik) <saurik@saurik.com>
+Installed-Size: 68
+Depends: openssh
+Filename: debs/autossh_1.4a-3_darwin-arm.deb
+Size: 11666
+MD5sum: 3be366502d523518a25cf16209108be9
+Section: Networking
+Priority: optional
+Description: continually reconnects an ssh session
+Name: Automatic SSH
+Tag: purpose::daemon, role::hacker
+
+Package: base
+Version: 1-9
+Architecture: darwin-arm
+Essential: yes
+Maintainer: Jay Freeman (saurik) <saurik@saurik.com>
+Installed-Size: 260
+Filename: debs/base_1-9_darwin-arm.deb
+Size: 1692
+MD5sum: 52395060cb6b3b8418a3b85dca806e0e
+Section: System
+Priority: required
+Description: underlying system directory structure
+Name: Base Structure
+Tag: purpose::backend, role::hacker
+
+Package: bash
+Version: 3.2-14
+Architecture: darwin-arm
+Essential: yes
+Maintainer: Jay Freeman (saurik) <saurik@saurik.com>
+Installed-Size: 828
+Depends: gettext, readline
+Filename: debs/bash_3.2-14_darwin-arm.deb
+Size: 405320
+MD5sum: fb956ac0b305db0106f3b7a01539f74e
+Section: Terminal_Support
+Priority: required
+Description: the best shell ever, written by Brian Fox
+Name: Bourne-Again SHell
+Tag: purpose::console, role::hacker
+
+Package: basic-cmds
+Version: 48-7
+Architecture: darwin-arm
+Maintainer: Jay Freeman (saurik) <saurik@saurik.com>
+Installed-Size: 92
+Filename: debs/basic-cmds_48-7_darwin-arm.deb
+Size: 11654
+MD5sum: 893f3a49c6235a9d59eff233ed3ae807
+Section: Utilities
+Priority: important
+Description: msg, uudecode, uuencode, write
+Tag: purpose::console, role::hacker
+
+Package: bc
+Version: 1.06-6
+Architecture: darwin-arm
+Maintainer: Jay Freeman (saurik) <saurik@saurik.com>
+Installed-Size: 176
+Filename: debs/bc_1.06-6_darwin-arm.deb
+Size: 71148
+MD5sum: a8629dec5087d966768c0d6060ed1050
+Section: Utilities
+Priority: important
+Description: arbitrary precision console calculator
+Tag: purpose::console, role::hacker
+
+Package: berkeleydb
+Version: 4.6.21-10
+Architecture: darwin-arm
+Maintainer: Jay Freeman (saurik) <saurik@saurik.com>
+Installed-Size: 1644
+Filename: debs/berkeleydb_4.6.21-10_darwin-arm.deb
+Size: 673344
+MD5sum: 5b1f67a791c4d7e4614609c5734461fd
+Section: Data_Storage
+Priority: standard
+Description: Oracle's embeddable database engine
+Name: Berkeley DB
+Tag: purpose::library, role::developer
+
+Package: bigboss
+Version: 0-7
+Architecture: darwin-arm
+Maintainer: Youssef Francis <francisois@gmail.com>
+Installed-Size: 52
+Filename: debs/bigboss_0-7_darwin-arm.deb
+Size: 2390
+MD5sum: a961efe731fb0a4f4a7019482d30126b
+Section: Repositories
+Priority: optional
+Description: BigBoss's APT repository
+Name: BigBoss's Source
+Tag: purpose::repository, role::enduser
+
+Package: bind
+Version: 9.4.2-8
+Architecture: darwin-arm
+Maintainer: Jay Freeman (saurik) <saurik@saurik.com>
+Installed-Size: 25804
+Depends: openssl
+Filename: debs/bind_9.4.2-8_darwin-arm.deb
+Size: 10378684
+MD5sum: e97626acca8b3e6d1ba0ba0a2be2466b
+Section: Networking
+Priority: important
+Description: the standard DNS server used by millions
+Name: BIND DNS Server
+Tag: purpose::console, purpose::daemon, role::hacker
+
+Package: bison
+Version: 2.3-7
+Architecture: darwin-arm
+Maintainer: Jay Freeman (saurik) <saurik@saurik.com>
+Installed-Size: 636
+Filename: debs/bison_2.3-7_darwin-arm.deb
+Size: 221488
+MD5sum: e3d21d333f4c5cfb74094e5a0cf52363
+Section: Development
+Priority: standard
+Description: GNU parser generator derived from Yacc
+Name: Bison
+Tag: purpose::console, role::developer
+
+Package: bitchx
+Version: 1.1-2
+Architecture: darwin-arm
+Maintainer: Jay Freeman (saurik) <saurik@saurik.com>
+Installed-Size: 5988
+Depends: libresolv, ncurses
+Filename: debs/bitchx_1.1-2_darwin-arm.deb
+Size: 1412234
+MD5sum: 1801c4f78945c8f0777e9b2f3c331f7e
+Section: Networking
+Priority: optional
+Description: incredibly common IRC attack client
+Name: BitchX
+Tag: purpose::console, role::hacker
+
+Package: bootstrap-cmds
+Version: 60-8
+Architecture: darwin-arm
+Maintainer: Jay Freeman (saurik) <saurik@saurik.com>
+Installed-Size: 292
+Filename: debs/bootstrap-cmds_60-8_darwin-arm.deb
+Size: 86068
+MD5sum: 0a90fcbadc8093f68387d77a67f4260a
+Section: Development
+Priority: optional
+Description: Mach interface and stub generator
+Name: Bootstrap Commands
+Tag: purpose::console, role::developer
+
+Package: bzip2
+Version: 1.0.4-7
+Architecture: darwin-arm
+Maintainer: Jay Freeman (saurik) <saurik@saurik.com>
+Installed-Size: 156
+Filename: debs/bzip2_1.0.4-7_darwin-arm.deb
+Size: 46908
+MD5sum: f3cf75b9e36f672b623faa9ab36ea02b
+Section: Archiving
+Priority: important
+Homepage: http://www.bzip.org/
+Description: compression that's slightly better than gzip
+Tag: purpose::console, role::hacker
+
+Package: class-dump
+Version: 3.1.2-1
+Architecture: darwin-arm
+Maintainer: Jay Freeman (saurik) <saurik@saurik.com>
+Installed-Size: 228
+Filename: debs/class-dump_3.1.2-1_darwin-arm.deb
+Size: 60518
+MD5sum: 94346361699baa5e8f4e5b405579b988
+Section: Development
+Priority: optional
+Description: reverse engineer Objective-C headers
+Name: Class Dump
+Tag: purpose::console, role::developer
+
+Package: classpath
+Version: 0.96.1-9
+Architecture: darwin-arm
+Maintainer: Jay Freeman (saurik) <saurik@saurik.com>
+Installed-Size: 10408
+Filename: debs/classpath_0.96.1-9_darwin-arm.deb
+Size: 9264868
+MD5sum: 7606018b450ae5f2d473446f2a421377
+Section: Java
+Priority: optional
+Description: open source implementation of Java
+Name: Classpath
+Tag: purpose::library, role::developer
+
+Package: connect.c
+Version: 0-3
+Architecture: darwin-arm
+Maintainer: Jay Freeman (saurik) <saurik@saurik.com>
+Installed-Size: 76
+Depends: libresolv
+Filename: debs/connect.c_0-3_darwin-arm.deb
+Size: 18114
+MD5sum: ca9cfe911252926b269abdbd5594896b
+Section: Networking
+Priority: optional
+Description: very simple SOCKS and https proxy
+Tag: purpose::daemon, role::hacker
+
+Package: coreutils
+Version: 6.9-12
+Architecture: darwin-arm
+Essential: yes
+Maintainer: Jay Freeman (saurik) <saurik@saurik.com>
+Installed-Size: 5840
+Depends: bash
+Filename: debs/coreutils_6.9-12_darwin-arm.deb
+Size: 2536398
+MD5sum: 4ef5f9dca445ed7b2a3bbc35ac72766a
+Section: Utilities
+Priority: standard
+Description: core set of Unix shell utilities from GNU
+Name: Core Utilities
+Tag: purpose::console, role::hacker
+
+Package: cpio
+Version: 2.9-7
+Architecture: darwin-arm
+Maintainer: Jay Freeman (saurik) <saurik@saurik.com>
+Installed-Size: 180
+Filename: debs/cpio_2.9-7_darwin-arm.deb
+Size: 76088
+MD5sum: d0155dfc79d83d2806dc792050a73509
+Section: Archiving
+Priority: optional
+Description: predecessor to tar that is used by RPM
+Tag: purpose::console, role::hacker
+
+Package: csu
+Version: 232-2
+Architecture: darwin-arm
+Maintainer: Jay Freeman (saurik) <saurik@saurik.com>
+Installed-Size: 36
+Filename: debs/csu_232-2_darwin-arm.deb
+Size: 2684
+MD5sum: 25f6773c1f9d95dd905bf821a7884a14
+Section: Development
+Priority: optional
+Description: library loading and support stubs
+Name: Csu
+Tag: purpose::library, role::developer
+
+Package: curl
+Version: 7.17.1-9
+Architecture: darwin-arm
+Maintainer: Jay Freeman (saurik) <saurik@saurik.com>
+Installed-Size: 764
+Depends: openssl
+Filename: debs/curl_7.17.1-9_darwin-arm.deb
+Size: 310820
+MD5sum: b53a80be1dbfb49e5dc16270e411e1bc
+Section: Networking
+Priority: standard
+Description: flexible multi-protocol file transfers
+Name: cURL
+Tag: purpose::console, role::hacker
+
+Package: cvs
+Version: 1.11.22-9
+Architecture: darwin-arm
+Maintainer: Jay Freeman (saurik) <saurik@saurik.com>
+Installed-Size: 988
+Filename: debs/cvs_1.11.22-9_darwin-arm.deb
+Size: 428972
+MD5sum: 3275d5e8209f1714aa5818097926741b
+Section: Data_Storage
+Priority: optional
+Description: the original popular revision control
+Tag: purpose::console, role::hacker
+
+Package: cydia
+Version: 1.0.2473-64
+Architecture: darwin-arm
+Essential: yes
+Maintainer: Jay Freeman (saurik) <saurik@saurik.com>
+Installed-Size: 512
+Depends: apt, darwintools, pcre
+Filename: debs/cydia_1.0.2473-64_darwin-arm.deb
+Size: 167714
+MD5sum: 0f628901096b202c9be0c8a402d26f0b
+Section: Packaging
+Priority: required
+Description: graphical iPhone front-end for APT
+Name: Cydia Installer
+Tag: purpose::uikit, cydia::essential, role::enduser
+
+Package: cydia-sources
+Version: 0-3
+Architecture: darwin-arm
+Essential: yes
+Maintainer: Jay Freeman (saurik) <saurik@saurik.com>
+Installed-Size: 12
+Depends: bigboss, modmyifone, saurik, ste, zodttd
+Conflicts: iphonesurge
+Filename: debs/cydia-sources_0-3_darwin-arm.deb
+Size: 674
+MD5sum: b0c56033535a1d4d80d0c2f79c7395e6
+Section: Repositories
+Priority: optional
+Description: recommended sources for Cydia
+Name: Cydia's Source Set
+Tag: purpose::repository, role::enduser
+
+Package: darwintools
+Version: 1-3
+Architecture: darwin-arm
+Essential: yes
+Maintainer: Jay Freeman (saurik) <saurik@saurik.com>
+Installed-Size: 48
+Filename: debs/darwintools_1-3_darwin-arm.deb
+Size: 5740
+MD5sum: 54065631a9540d16feb943c2cc102ed1
+Section: Administration
+Priority: required
+Description: startupfiletool, sw_vers
+Name: Darwin Tools
+Tag: purpose::console, role::hacker
+
+Package: developer-cmds
+Version: 48-2
+Architecture: darwin-arm
+Maintainer: Jay Freeman (saurik) <saurik@saurik.com>
+Installed-Size: 276
+Filename: debs/developer-cmds_48-2_darwin-arm.deb
+Size: 75848
+MD5sum: 1fd22562a4faecf6e5433586d5a49950
+Section: Development
+Priority: important
+Description: ctags, error, hexdump, rpcgen, unifdef
+Tag: purpose::console, role::developer
+
+Package: dict
+Version: 1.9.9-6
+Architecture: darwin-arm
+Maintainer: Jay Freeman (saurik) <saurik@saurik.com>
+Installed-Size: 636
+Filename: debs/dict_1.9.9-6_darwin-arm.deb
+Size: 191014
+MD5sum: ffb85e681fe08dd2669cd6ce8e7fb82d
+Section: Networking
+Priority: optional
+Description: client for accessing online dictionaries
+Tag: purpose::console, role::hacker
+
+Package: diffutils
+Version: 2.8.1-6
+Architecture: darwin-arm
+Maintainer: Jay Freeman (saurik) <saurik@saurik.com>
+Installed-Size: 252
+Filename: debs/diffutils_2.8.1-6_darwin-arm.deb
+Size: 101110
+MD5sum: 23c3dcc8e7baab50d4c504fa99c9e545
+Section: Development
+Priority: important
+Description: compare two files for differences
+Name: Diff Utilities
+Tag: purpose::console, role::hacker
+
+Package: diskdev-cmds
+Version: 419-9
+Architecture: darwin-arm
+Essential: yes
+Maintainer: Jay Freeman (saurik) <saurik@saurik.com>
+Installed-Size: 720
+Depends: libutil
+Filename: debs/diskdev-cmds_419-9_darwin-arm.deb
+Size: 168168
+MD5sum: 9e3575e2442cb5681c99e4e8da4c4eb2
+Section: System
+Priority: required
+Description: mount, quota, fsck, fstyp, fdisk, tunefs
+Tag: purpose::console, role::hacker
+
+Package: dmg2img
+Version: 0-6
+Architecture: darwin-arm
+Maintainer: Jay Freeman (saurik) <saurik@saurik.com>
+Installed-Size: 40
+Filename: debs/dmg2img_0-6_darwin-arm.deb
+Size: 5886
+MD5sum: 75daab48cca226f584e77a33c6006a3c
+Section: Archiving
+Priority: optional
+Description: converts compressed dmgs to HFS+
+Name: DMG2IMG
+Tag: purpose::console, role::hacker
+
+Package: dpkg
+Version: 1.13.25-14
+Architecture: darwin-arm
+Essential: yes
+Maintainer: Jay Freeman (saurik) <saurik@saurik.com>
+Installed-Size: 1096
+Depends: bash, bzip2, coreutils, diffutils, findutils, gzip, ncurses, tar
+Filename: debs/dpkg_1.13.25-14_darwin-arm.deb
+Size: 351364
+MD5sum: ae54e71ee8fcaf22d1b700114eb52cea
+Section: Packaging
+Priority: required
+Description: package maintainance tools from Debian
+Name: Debian Packager
+Tag: purpose::console, role::hacker
+
+Package: ed
+Version: 0.8-8
+Architecture: darwin-arm
+Maintainer: Jay Freeman (saurik) <saurik@saurik.com>
+Installed-Size: 140
+Filename: debs/ed_0.8-8_darwin-arm.deb
+Size: 49284
+MD5sum: 940f53c0e6e7b1f15ac947a782041311
+Section: Text_Editors
+Priority: important
+Description: the standard text editor, 'nuff said
+Tag: purpose::console, role::hacker
+
+Package: expat
+Version: 2.0.1-8
+Architecture: darwin-arm
+Maintainer: Jay Freeman (saurik) <saurik@saurik.com>
+Installed-Size: 240
+Filename: debs/expat_2.0.1-8_darwin-arm.deb
+Size: 76006
+MD5sum: c39e990d7d8b4fc2ec180db3b12f6598
+Section: Development
+Priority: standard
+Description: stream-oriented XML parser written in C
+Name: XML Parser Toolkit
+Tag: purpose::library, role::developer
+
+Package: faac
+Version: 1.26-2
+Architecture: darwin-arm
+Maintainer: Jay Freeman (saurik) <saurik@saurik.com>
+Installed-Size: 1120
+Filename: debs/faac_1.26-2_darwin-arm.deb
+Size: 412578
+MD5sum: c76b016c4369a4efc21385712746fbcf
+Section: Multimedia
+Priority: optional
+Description: open source library for MPEG-4 AAC
+Name: FAAC
+Tag: purpose::library, role::developer
+
+Package: faad
+Version: 2.6.1-3
+Architecture: darwin-arm
+Maintainer: Jay Freeman (saurik) <saurik@saurik.com>
+Installed-Size: 436
+Filename: debs/faad_2.6.1-3_darwin-arm.deb
+Size: 230732
+MD5sum: b2c49008251954dcf8ea385bb7dc485d
+Section: Multimedia
+Priority: optional
+Description: open source library for MPEG-4 AAC
+Name: FAAD
+Tag: purpose::library, role::developer
+
+Package: fastjar
+Version: 0.94-6
+Architecture: darwin-arm
+Maintainer: Jay Freeman (saurik) <saurik@saurik.com>
+Installed-Size: 80
+Filename: debs/fastjar_0.94-6_darwin-arm.deb
+Size: 21310
+MD5sum: 7c981656ffccfb08b5008b0991e4f492
+Section: Archiving
+Priority: optional
+Description: faster native alternative to Java's jar
+Tag: purpose::console, role::hacker
+
+Package: file
+Version: 4.23-7
+Architecture: darwin-arm
+Maintainer: Jay Freeman (saurik) <saurik@saurik.com>
+Installed-Size: 1760
+Filename: debs/file_4.23-7_darwin-arm.deb
+Size: 318592
+MD5sum: ced101760efb8f7b4d01f4510038a89d
+Section: Utilities
+Priority: important
+Description: guesses the type of a file from contents
+Tag: purpose::console, role::hacker
+
+Package: file-cmds
+Version: 184-6
+Architecture: darwin-arm
+Maintainer: Jay Freeman (saurik) <saurik@saurik.com>
+Installed-Size: 280
+Filename: debs/file-cmds_184-6_darwin-arm.deb
+Size: 75414
+MD5sum: 98e6a5e641425e82dc838c247b80f9a4
+Section: Utilities
+Priority: important
+Description: chflags, compress, ipcrm, ipcs, pax
+Tag: purpose::console, role::hacker
+
+Package: findutils
+Version: 4.2.31-8
+Architecture: darwin-arm
+Maintainer: Jay Freeman (saurik) <saurik@saurik.com>
+Installed-Size: 516
+Depends: sed
+Filename: debs/findutils_4.2.31-8_darwin-arm.deb
+Size: 211658
+MD5sum: c9d02163b8ede2bae218fe42d1a75edb
+Section: Utilities
+Priority: important
+Description: indexes and searches filesystems
+Name: Find Utilities
+Tag: purpose::console, role::hacker
+
+Package: flex
+Version: 2.5.34-7
+Architecture: darwin-arm
+Maintainer: Jay Freeman (saurik) <saurik@saurik.com>
+Installed-Size: 396
+Filename: debs/flex_2.5.34-7_darwin-arm.deb
+Size: 153856
+MD5sum: cc5702860af6f9e95526c50a6761c37a
+Section: Development
+Priority: standard
+Description: GNU lexer derived from Lex
+Name: Flex
+Tag: purpose::console, role::developer
+
+Package: flite
+Version: 1.3-6
+Architecture: darwin-arm
+Maintainer: Jay Freeman (saurik) <saurik@saurik.com>
+Installed-Size: 6676
+Filename: debs/flite_1.3-6_darwin-arm.deb
+Size: 4500418
+MD5sum: fc39a3753b856d0aabfd419fc9b5d3b2
+Section: Multimedia
+Priority: optional
+Description: embedded text-to-speech library
+Name: Festival-Lite
+Tag: purpose::console, role::developer
+
+Package: gawk
+Version: 3.1.6-6
+Architecture: darwin-arm
+Maintainer: Jay Freeman (saurik) <saurik@saurik.com>
+Installed-Size: 532
+Filename: debs/gawk_3.1.6-6_darwin-arm.deb
+Size: 214096
+MD5sum: 1b953c14162b09c0ff157298b631a2b9
+Section: Utilities
+Priority: important
+Description: GNU's heavy-weight implementation of awk
+Name: Gawk
+Tag: purpose::console, role::hacker
+
+Package: gcrypt
+Version: 1.4.0-8
+Architecture: darwin-arm
+Maintainer: Jay Freeman (saurik) <saurik@saurik.com>
+Installed-Size: 708
+Depends: libgpg-error
+Filename: debs/gcrypt_1.4.0-8_darwin-arm.deb
+Size: 296920
+MD5sum: b6624b78528ca84399b90b0ef82ce32f
+Section: Security
+Priority: optional
+Description: LGPL cryptographic algorithm library
+Name: GNU Cryptography
+Tag: purpose::library, role::developer
+
+Package: gdata-objectivec-client
+Version: 129-1
+Architecture: darwin-arm
+Maintainer: Jay Freeman (saurik) <saurik@saurik.com>
+Installed-Size: 1732
+Depends: libxml2
+Filename: debs/gdata-objectivec-client_129-1_darwin-arm.deb
+Size: 293678
+MD5sum: fcb3891adf926afc21570b63f2c04919
+Section: Development
+Priority: optional
+Description: GData client library (Objective-C)
+Name: Google Data APIs
+Tag: purpose::library, role::developer
+
+Package: gdb
+Version: 952-4
+Architecture: darwin-arm
+Maintainer: Jay Freeman (saurik) <saurik@saurik.com>
+Installed-Size: 10968
+Depends: ncurses, readline, sqlite3
+Filename: debs/gdb_952-4_darwin-arm.deb
+Size: 4646980
+MD5sum: 4139bc018914dedb9a5ff13d174a0c5f
+Section: Development
+Priority: optional
+Description: debugger for native c programs
+Name: GNU Debugger
+Tag: purpose::console, role::developer
+
+Package: gettext
+Version: 0.17-5
+Architecture: darwin-arm
+Maintainer: Jay Freeman (saurik) <saurik@saurik.com>
+Installed-Size: 5192
+Filename: debs/gettext_0.17-5_darwin-arm.deb
+Size: 1974546
+MD5sum: d1e0a09222ed5ef576ce31ad17c72ec3
+Section: System
+Priority: optional
+Description: internationalization helper for strings
+Tag: purpose::library, role::developer
+
+Package: git
+Version: 1.5.6.rc0-1
+Architecture: darwin-arm
+Maintainer: Jay Freeman (saurik) <saurik@saurik.com>
+Installed-Size: 6360
+Depends: curl, expat, openssl
+Filename: debs/git_1.5.6.rc0-1_darwin-arm.deb
+Size: 2969410
+MD5sum: fc7a7f5c29f0c692d390788600373342
+Section: Data_Storage
+Priority: optional
+Description: fast content-addressable filesystem
+Name: Git
+Tag: purpose::console, role::hacker
+
+Package: glib
+Version: 2.12.13-5
+Architecture: darwin-arm
+Maintainer: Jay Freeman (saurik) <saurik@saurik.com>
+Installed-Size: 1764
+Depends: gettext
+Filename: debs/glib_2.12.13-5_darwin-arm.deb
+Size: 501178
+MD5sum: 6b8a3c1dab1c017f89b1ef403f1af0a2
+Section: Development
+Priority: optional
+Description: basic object management used by Gnome
+Tag: purpose::library, role::developer
+
+Package: gmp
+Version: 4.2.2-1
+Architecture: darwin-arm
+Maintainer: Jay Freeman (saurik) <saurik@saurik.com>
+Installed-Size: 548
+Filename: debs/gmp_4.2.2-1_darwin-arm.deb
+Size: 210660
+MD5sum: a36243b0780493d5c59921f0cbf07573
+Section: Development
+Priority: optional
+Homepage: http://gmplib.org/
+Description: (Big) Arithmetic Library
+Name: GNU Multiple Precision
+Tag: purpose::library, role::developer
+
+Package: gnupg
+Version: 1.4.8-8
+Architecture: darwin-arm
+Essential: yes
+Maintainer: Jay Freeman (saurik) <saurik@saurik.com>
+Installed-Size: 1944
+Depends: ncurses
+Filename: debs/gnupg_1.4.8-8_darwin-arm.deb
+Size: 947362
+MD5sum: c6219f83d51adabe5e45231317486941
+Section: Security
+Priority: required
+Description: older encryption compatible with OpenPGP
+Name: GNU Privacy Guard
+Tag: purpose::console, role::hacker
+
+Package: gnupg2
+Version: 2.0.8-8
+Architecture: darwin-arm
+Maintainer: Jay Freeman (saurik) <saurik@saurik.com>
+Installed-Size: 3560
+Depends: gcrypt, gnupth, libassuan, libksba
+Filename: debs/gnupg2_2.0.8-8_darwin-arm.deb
+Size: 1594060
+MD5sum: 93b34994c590dc31ed540f93bc847536
+Section: Security
+Priority: optional
+Description: newer encryption compatible with OpenPGP
+Name: GnuPG 2
+Tag: purpose::console, role::hacker
+
+Package: gnupth
+Version: 2.0.7-8
+Architecture: darwin-arm
+Maintainer: Jay Freeman (saurik) <saurik@saurik.com>
+Installed-Size: 172
+Filename: debs/gnupth_2.0.7-8_darwin-arm.deb
+Size: 46042
+MD5sum: b2ee0b42495eb786851976c32b710eec
+Section: Development
+Priority: optional
+Description: portable threading library used by X
+Name: GNU Portable Threads
+Tag: purpose::library, role::developer
+
+Package: grep
+Version: 2.5-7
+Architecture: darwin-arm
+Maintainer: Jay Freeman (saurik) <saurik@saurik.com>
+Installed-Size: 160
+Depends: gettext
+Filename: debs/grep_2.5-7_darwin-arm.deb
+Size: 72986
+MD5sum: dfefced7c87aa5ec4932cf501ce091b8
+Section: Utilities
+Priority: important
+Description: searches files for regular expressions
+Tag: purpose::console, role::hacker
+
+Package: gzip
+Version: 1.3.12-6
+Architecture: darwin-arm
+Essential: yes
+Maintainer: Jay Freeman (saurik) <saurik@saurik.com>
+Installed-Size: 180
+Filename: debs/gzip_1.3.12-6_darwin-arm.deb
+Size: 60518
+MD5sum: 1a6fadba00eb7de507ffa734ccc3c46a
+Section: Archiving
+Priority: required
+Description: the standard Unix compression algorithm
+Tag: purpose::console, role::hacker
+
+Package: ice
+Version: 1.0.4-6
+Architecture: darwin-arm
+Maintainer: Jay Freeman (saurik) <saurik@saurik.com>
+Installed-Size: 192
+Depends: xproto, xtrans
+Filename: debs/ice_1.0.4-6_darwin-arm.deb
+Size: 54006
+MD5sum: 57fbd120255835a374dbe04f388bd08b
+Section: X_Window
+Priority: optional
+Description: X's inter-client exchange library
+Name: Inter-Client Exchange
+Tag: purpose::library, role::developer
+
+Package: indent
+Version: 2.2.9-6
+Architecture: darwin-arm
+Maintainer: Jay Freeman (saurik) <saurik@saurik.com>
+Installed-Size: 172
+Filename: debs/indent_2.2.9-6_darwin-arm.deb
+Size: 72312
+MD5sum: 6618e9a1f43d4c574890c1df04d3a09f
+Section: Development
+Priority: standard
+Description: automatically prettifies a C program
+Tag: purpose::console, role::hacker
+
+Package: inetutils
+Version: 1.5-9
+Architecture: darwin-arm
+Maintainer: Jay Freeman (saurik) <saurik@saurik.com>
+Installed-Size: 1344
+Depends: libresolv
+Filename: debs/inetutils_1.5-9_darwin-arm.deb
+Size: 496564
+MD5sum: 75b9846a13aece31cc3010223634cffe
+Section: Networking
+Priority: standard
+Description: ftp, inetd, ping, rlogin, telnet, tftp
+Tag: purpose::console, role::hacker
+
+Package: inputproto
+Version: 1.4.2.1-6
+Architecture: darwin-arm
+Maintainer: Jay Freeman (saurik) <saurik@saurik.com>
+Installed-Size: 128
+Filename: debs/inputproto_1.4.2.1-6_darwin-arm.deb
+Size: 14764
+MD5sum: 4d930bc14026dba396e112224762a035
+Section: X_Window
+Priority: optional
+Description: prototypes for X's input layer
+Name: Input (Prototypes)
+Tag: purpose::library, role::developer
+
+Package: iokittools
+Version: 76-8
+Architecture: darwin-arm
+Maintainer: Jay Freeman (saurik) <saurik@saurik.com>
+Installed-Size: 80
+Depends: ncurses
+Filename: debs/iokittools_76-8_darwin-arm.deb
+Size: 13968
+MD5sum: 56c1da2de6421d038953d3297a479e83
+Section: Administration
+Priority: important
+Description: ioalloccount, ioclasscount, ioreg
+Name: IOKit Tools
+Tag: purpose::console, role::hacker
+
+Package: iphone-gcc
+Version: 4.2-20080604-1-8
+Architecture: darwin-arm
+Maintainer: Jay Freeman (saurik) <saurik@saurik.com>
+Installed-Size: 91532
+Depends: csu, libgcc, odcctools
+Filename: debs/iphone-gcc_4.2-20080604-1-8_darwin-arm.deb
+Size: 29740308
+MD5sum: e6697dd43549684f1542022ce21656ad
+Section: Development
+Priority: optional
+Description: a native c compiler _on_ the phone
+Name: GNU C Compiler
+Tag: purpose::console, role::developer
+
+Package: iphone-java
+Version: 1.0.2474-15
+Architecture: darwin-arm
+Maintainer: Jay Freeman (saurik) <saurik@saurik.com>
+Installed-Size: 1424
+Depends: javasqlite, rhino, uicaboodle
+Filename: debs/iphone-java_1.0.2474-15_darwin-arm.deb
+Size: 153814
+MD5sum: fa6a7ee9bd0c8a3b45b1fe9735fd7c40
+Section: Java
+Priority: optional
+Description: example applications (with source) in Java
+Name: iPhone/Java
+Tag: purpose::uikit, role::developer
+
+Package: iphone-python
+Version: 1.0.2344-5
+Architecture: darwin-arm
+Maintainer: Jay Freeman (saurik) <saurik@saurik.com>
+Installed-Size: 708
+Depends: uicaboodle.py
+Filename: debs/iphone-python_1.0.2344-5_darwin-arm.deb
+Size: 74610
+MD5sum: e021b2196244bb914d62420a65ed416f
+Section: Scripting
+Priority: optional
+Description: example applications (with source) in Python
+Name: iPhone/Python
+Tag: purpose::uikit, role::developer
+
+Package: iphonestuff
+Version: 0-1
+Architecture: darwin-arm
+Maintainer: Nik S Denin <wolf.step@gmail.com>
+Installed-Size: 28
+Filename: debs/iphonestuff_0-1_darwin-arm.deb
+Size: 836
+MD5sum: 1139bfb10e7e0d1382fd82518d7d1c16
+Section: Repositories
+Priority: optional
+Description: iPhone Stuff's APT repository
+Name: iPhone Stuff's Source
+Tag: purpose::repository, role::enduser
+
+Package: iphonesurge
+Version: 0-7
+Architecture: darwin-arm
+Maintainer: Youssef Francis <francisois@gmail.com>
+Installed-Size: 28
+Filename: debs/iphonesurge_0-7_darwin-arm.deb
+Size: 860
+MD5sum: 0ba6fa2d96fc295dbbae131b2a3ca685
+Section: Repositories
+Priority: optional
+Description: obsolete, upgrade, but don't install
+Name: iPhone Surge's Source
+Tag: purpose::repository, role::enduser
+
+Package: irssi
+Version: 0.8.12-7
+Architecture: darwin-arm
+Maintainer: Jay Freeman (saurik) <saurik@saurik.com>
+Installed-Size: 2028
+Depends: gettext, glib, ncurses, openssl
+Filename: debs/irssi_0.8.12-7_darwin-arm.deb
+Size: 469194
+MD5sum: 1fd4301f804dbc0d36b2c520ad4f410b
+Section: Networking
+Priority: optional
+Description: supposedly advanced console IRC client
+Tag: purpose::console, role::hacker
+
+Package: jamvm
+Version: 1.5.1b2-17
+Architecture: darwin-arm
+Maintainer: Jay Freeman (saurik) <saurik@saurik.com>
+Installed-Size: 504
+Depends: classpath
+Provides: jvm
+Filename: debs/jamvm_1.5.1b2-17_darwin-arm.deb
+Size: 212758
+MD5sum: e3d008a2bb65775ecdb3dd80aab174e2
+Section: Java
+Priority: optional
+Description: small, intricate, fast Java interpreter
+Name: JamVM
+Tag: purpose::console, role::hacker
+
+Package: javasqlite
+Version: 20080130-13
+Architecture: darwin-arm
+Maintainer: Jay Freeman (saurik) <saurik@saurik.com>
+Installed-Size: 140
+Depends: sqlite3
+Filename: debs/javasqlite_20080130-13_darwin-arm.deb
+Size: 72190
+MD5sum: f354f64a57a0310aed0f6d9523ce89d9
+Section: Java
+Priority: optional
+Description: JNI bindings and JDBC driver for SQLite
+Name: Java SQLite
+Tag: purpose::library, role::developer
+
+Package: jikes
+Version: 1.22-7
+Architecture: darwin-arm
+Maintainer: Jay Freeman (saurik) <saurik@saurik.com>
+Installed-Size: 2088
+Depends: classpath
+Filename: debs/jikes_1.22-7_darwin-arm.deb
+Size: 862046
+MD5sum: 83d757a6e02bba497ceedd9d744c25cd
+Section: Java
+Priority: optional
+Description: native faster alternative to Java's javac
+Name: Jikes
+Tag: purpose::console, role::developer
+
+Package: jocstrap
+Version: 1.0.2466-18
+Architecture: darwin-arm
+Maintainer: Jay Freeman (saurik) <saurik@saurik.com>
+Installed-Size: 1804
+Depends: apr, jamvm, libffi
+Filename: debs/jocstrap_1.0.2466-18_darwin-arm.deb
+Size: 1577782
+MD5sum: 708501213df23d8cb0574bbcc9b8a66a
+Section: Java
+Priority: optional
+Description: Java/Objective-C connection library
+Name: JocStrap
+Tag: purpose::library, role::developer
+
+Package: kbproto
+Version: 1.0.3-5
+Architecture: darwin-arm
+Maintainer: Jay Freeman (saurik) <saurik@saurik.com>
+Installed-Size: 164
+Filename: debs/kbproto_1.0.3-5_darwin-arm.deb
+Size: 24528
+MD5sum: 99b706ff8d7f4482d16afcb7c7ea8c1c
+Section: X_Window
+Priority: optional
+Description: prototypes for X's keyboard layer
+Tag: purpose::library, role::developer
+
+Package: kext-tools
+Version: 117-7
+Architecture: darwin-arm
+Maintainer: Jay Freeman (saurik) <saurik@saurik.com>
+Installed-Size: 244
+Filename: debs/kext-tools_117-7_darwin-arm.deb
+Size: 55112
+MD5sum: a4737f42c8110e9cb5ad61c32239ee22
+Section: Administration
+Priority: important
+Description: tools that work with kernel extensions
+Name: Kernel Extension Tools
+Tag: purpose::console, role::hacker
+
+Package: krb5
+Version: 1.6.3-9
+Architecture: darwin-arm
+Maintainer: Jay Freeman (saurik) <saurik@saurik.com>
+Installed-Size: 8212
+Depends: libresolv, ncurses
+Filename: debs/krb5_1.6.3-9_darwin-arm.deb
+Size: 2432632
+MD5sum: 3710bc4f72183b643737fcf182318740
+Section: Security
+Priority: optional
+Description: giant authentication system from hell ;P
+Name: Kerberos
+Tag: purpose::library, purpose::console, role::developer
+
+Package: lame
+Version: 3.98b8-1
+Architecture: darwin-arm
+Maintainer: Jay Freeman (saurik) <saurik@saurik.com>
+Installed-Size: 588
+Filename: debs/lame_3.98b8-1_darwin-arm.deb
+Size: 276606
+MD5sum: c3ee57501ad4efb8c117869af595211d
+Section: Multimedia
+Priority: optional
+Description: open source (lgpl) mp3 encoder
+Name: LAME
+Tag: purpose::library, role::developer
+
+Package: less
+Version: 416-7
+Architecture: darwin-arm
+Maintainer: Jay Freeman (saurik) <saurik@saurik.com>
+Installed-Size: 232
+Depends: ncurses
+Filename: debs/less_416-7_darwin-arm.deb
+Size: 87608
+MD5sum: 2bcef404f1c92e15048e04d60481b7c6
+Section: Utilities
+Priority: important
+Description: provides less information than more does
+Tag: purpose::console, role::hacker
+
+Package: libarchive
+Version: 2.4.11-4
+Architecture: darwin-arm
+Maintainer: Jay Freeman (saurik) <saurik@saurik.com>
+Installed-Size: 300
+Filename: debs/libarchive_2.4.11-4_darwin-arm.deb
+Size: 112516
+MD5sum: 36602b0717ba8ddeb549013c8bbedd26
+Section: Archiving
+Priority: optional
+Description: backend library for working with tar files
+Tag: purpose::library, role::developer
+
+Package: libarmfp
+Version: 0-3
+Architecture: darwin-arm
+Maintainer: Jay Freeman (saurik) <saurik@saurik.com>
+Installed-Size: 32
+Filename: debs/libarmfp_0-3_darwin-arm.deb
+Size: 1244
+MD5sum: d1278bfd8e83fc5b5d1c58d1b37bf90d
+Section: System
+Priority: optional
+Description: library used by older iPhone software
+Name: ARM Floating Point
+Tag: purpose::library, role::developer
+
+Package: libassuan
+Version: 1.0.2-8
+Architecture: darwin-arm
+Maintainer: Jay Freeman (saurik) <saurik@saurik.com>
+Installed-Size: 1064
+Depends: gnupth
+Filename: debs/libassuan_1.0.2-8_darwin-arm.deb
+Size: 265280
+MD5sum: 4d1a4459fcd7834ed20942c911b50777
+Section: Development
+Priority: optional
+Description: GnuPG's inter-process communication
+Name: Assuan
+Tag: purpose::library, role::developer
+
+Package: libdict
+Version: 0.9-6
+Architecture: darwin-arm
+Maintainer: Jay Freeman (saurik) <saurik@saurik.com>
+Installed-Size: 412
+Filename: debs/libdict_0.9-6_darwin-arm.deb
+Size: 81770
+MD5sum: 373f9971d57c06a3755ec4ca3b6a1dea
+Section: Networking
+Priority: optional
+Description: backend library for dictionary servers
+Tag: purpose::library, role::developer
+
+Package: libffi
+Version: 130618-7
+Architecture: darwin-arm
+Maintainer: Jay Freeman (saurik) <saurik@saurik.com>
+Installed-Size: 60
+Filename: debs/libffi_130618-7_darwin-arm.deb
+Size: 8520
+MD5sum: 9c88ae435a748c1c101b3c5ba5d9e13c
+Section: Development
+Priority: optional
+Description: dynamic generation of function calls
+Tag: purpose::library, role::developer
+
+Package: libgcc
+Version: 4.2-20080410-1-2
+Architecture: darwin-arm
+Essential: yes
+Maintainer: Jay Freeman (saurik) <saurik@saurik.com>
+Installed-Size: 316
+Filename: debs/libgcc_4.2-20080410-1-2_darwin-arm.deb
+Size: 68634
+MD5sum: 60a3693a15727fea62cd4f3210042ec4
+Section: System
+Priority: required
+Description: core library used by everything
+Tag: purpose::library, role::developer
+
+Package: libgpg-error
+Version: 1.6-8
+Architecture: darwin-arm
+Maintainer: Jay Freeman (saurik) <saurik@saurik.com>
+Installed-Size: 160
+Filename: debs/libgpg-error_1.6-8_darwin-arm.deb
+Size: 25378
+MD5sum: cf5c5d4aac077e89782dbc4b39b363f3
+Section: Security
+Priority: optional
+Description: GnuPG's error management library
+Name: GnuPG Errors
+Tag: purpose::library, role::developer
+
+Package: libgpod
+Version: 0.6.0-1
+Architecture: darwin-arm
+Maintainer: Jay Freeman (saurik) <saurik@saurik.com>
+Installed-Size: 288
+Depends: glib
+Filename: debs/libgpod_0.6.0-1_darwin-arm.deb
+Size: 70774
+MD5sum: 41c3080d0fc448279c78aaa08c540671
+Section: Development
+Priority: optional
+Homepage: http://www.gtkpod.org/libgpod.html
+Description: iPod data access library
+Author: Jorg Schuler <jcsjcs@users.sourceforge.net>
+Tag: purpose::library, role::developer
+
+Package: libksba
+Version: 1.0.2-8
+Architecture: darwin-arm
+Maintainer: Jay Freeman (saurik) <saurik@saurik.com>
+Installed-Size: 276
+Depends: libgpg-error
+Filename: debs/libksba_1.0.2-8_darwin-arm.deb
+Size: 96868
+MD5sum: 89bddc9cf881b2a2bbcb321724cad104
+Section: Security
+Priority: optional
+Description: GnuPG's certification management library
+Name: KSBA
+Tag: purpose::library, role::developer
+
+Package: libpcap
+Version: 0.9.8-7
+Architecture: darwin-arm
+Maintainer: Jay Freeman (saurik) <saurik@saurik.com>
+Installed-Size: 188
+Filename: debs/libpcap_0.9.8-7_darwin-arm.deb
+Size: 74956
+MD5sum: a6dd1fe96cdb5d04004dab7fa9978235
+Section: Networking
+Priority: standard
+Description: low-level network capture library
+Tag: purpose::library, role::developer
+
+Package: libresolv
+Version: 19-7
+Architecture: darwin-arm
+Maintainer: Jay Freeman (saurik) <saurik@saurik.com>
+Installed-Size: 260
+Filename: debs/libresolv_19-7_darwin-arm.deb
+Size: 76592
+MD5sum: a81b7a0b42108533abe3605a33ac7fe8
+Section: Networking
+Priority: important
+Description: Darwin's copy of Bind's resolution engine
+Tag: purpose::library, role::developer
+
+Package: libsigc++
+Version: 2.0.18-1
+Architecture: darwin-arm
+Maintainer: Jay Freeman (saurik) <saurik@saurik.com>
+Installed-Size: 1696
+Filename: debs/libsigc++_2.0.18-1_darwin-arm.deb
+Size: 112776
+MD5sum: eb8564f887bb8f432b43cae5f01c0161
+Section: Development
+Priority: optional
+Description: callback framework for C++
+Tag: purpose::library, role::developer
+
+Package: libutil
+Version: 11-9
+Architecture: darwin-arm
+Essential: yes
+Maintainer: Jay Freeman (saurik) <saurik@saurik.com>
+Installed-Size: 88
+Filename: debs/libutil_11-9_darwin-arm.deb
+Size: 13488
+MD5sum: 85417bf02f068ca73c02f975e8e2c1d3
+Section: System
+Priority: required
+Description: various utility functions used by Darwin
+
+Package: libvncserver
+Version: 0.9.1-2
+Architecture: darwin-arm
+Maintainer: Jay Freeman (saurik) <saurik@saurik.com>
+Installed-Size: 584
+Filename: debs/libvncserver_0.9.1-2_darwin-arm.deb
+Size: 200074
+MD5sum: a8eb17227937505e385681568d02ab77
+Section: Development
+Priority: optional
+Homepage: http://libvncserver.sourceforge.net/
+Description: backend library for VNC servers
+Name: LibVNCServer
+Author: Johannes Schindelin <Johannes.Schindelin@RuBBISHgmx.de>
+Tag: purpose::library, role::developer
+
+Package: libxml2
+Version: 2.6.30-9
+Architecture: darwin-arm
+Essential: yes
+Maintainer: Jay Freeman (saurik) <saurik@saurik.com>
+Installed-Size: 1912
+Filename: debs/libxml2_2.6.30-9_darwin-arm.deb
+Size: 694604
+MD5sum: e0492b9cd69030d3a070f62ee546a1a9
+Section: Development
+Priority: standard
+Description: very popular XML parser from Gnome
+Tag: purpose::library, role::developer
+
+Package: lighttpd
+Version: 1.4.18-2
+Architecture: darwin-arm
+Maintainer: Jay Freeman (saurik) <saurik@saurik.com>
+Installed-Size: 3020
+Depends: openssl
+Filename: debs/lighttpd_1.4.18-2_darwin-arm.deb
+Size: 899810
+MD5sum: 08f8ffbd2180d050577e96d28be80787
+Section: Networking
+Priority: optional
+Description: very small, supposedly fast, webserver
+Tag: purpose::daemon, role::hacker
+
+Package: links
+Version: 0.99-7
+Architecture: darwin-arm
+Maintainer: Jay Freeman (saurik) <saurik@saurik.com>
+Installed-Size: 972
+Depends: openssl
+Filename: debs/links_0.99-7_darwin-arm.deb
+Size: 452102
+MD5sum: 8e87993498eadb33279830d51b97c4a2
+Section: Networking
+Priority: standard
+Description: console web browser with mouse support
+Tag: purpose::console, role::hacker
+
+Package: lynx
+Version: 2.8.6-9
+Architecture: darwin-arm
+Maintainer: Jay Freeman (saurik) <saurik@saurik.com>
+Installed-Size: 1564
+Depends: ncurses, openssl
+Filename: debs/lynx_2.8.6-9_darwin-arm.deb
+Size: 755894
+MD5sum: 6e00b60c332f5917774c776160804b18
+Section: Networking
+Priority: optional
+Description: older, better, console web browser
+Name: Lynx
+Tag: purpose::console, role::hacker
+
+Package: m4
+Version: 1.4.10-7
+Architecture: darwin-arm
+Maintainer: Jay Freeman (saurik) <saurik@saurik.com>
+Installed-Size: 252
+Filename: debs/m4_1.4.10-7_darwin-arm.deb
+Size: 115332
+MD5sum: 54b55b1209cf4de80ed67701ce4f96b3
+Section: Scripting
+Priority: important
+Description: arcane macro processing engine
+Name: m4 Processor
+Tag: purpose::console, role::hacker
+
+Package: make
+Version: 3.81-8
+Architecture: darwin-arm
+Maintainer: Jay Freeman (saurik) <saurik@saurik.com>
+Installed-Size: 208
+Filename: debs/make_3.81-8_darwin-arm.deb
+Size: 99258
+MD5sum: 58b04ca54eae42b0d5a7d3d744058548
+Section: Development
+Priority: important
+Description: dependency-based build environments
+Name: Make
+Tag: purpose::console, role::hacker
+
+Package: mc
+Version: 4.6.1-1
+Architecture: darwin-arm
+Maintainer: Jay Freeman (saurik) <saurik@saurik.com>
+Installed-Size: 1456
+Depends: glib, ncurses
+Filename: debs/mc_4.6.1-1_darwin-arm.deb
+Size: 461858
+MD5sum: 61efa985c7dedacf2122ada59dd5c509
+Section: Terminal_Support
+Priority: optional
+Homepage: http://www.ibiblio.org/mc/
+Description: portable console file manager
+Name: Midnight Commander
+Tag: purpose::console, role::hacker
+
+Package: metasploit3
+Version: 3.2-5450-9
+Architecture: darwin-arm
+Maintainer: Chris Baker (extremis) <extremis@exploit.org>
+Installed-Size: 25948
+Depends: rubygems
+Filename: debs/metasploit3_3.2-5450-9_darwin-arm.deb
+Size: 5066516
+MD5sum: c44bdaca1f64a70ee845a9e1fa50c8ce
+Section: Security
+Priority: optional
+Description: development platform for creating security tools and exploits
+Name: Metasploit
+Tag: purpose::console, role::hacker
+
+Package: minicom
+Version: 2.2-6
+Architecture: darwin-arm
+Maintainer: Jay Freeman (saurik) <saurik@saurik.com>
+Installed-Size: 252
+Depends: ncurses
+Filename: debs/minicom_2.2-6_darwin-arm.deb
+Size: 104208
+MD5sum: 97944c2d6b2531e6b6eb60fd7a49ffde
+Section: Networking
+Priority: optional
+Description: serial communication software
+Tag: purpose::console, role::hacker
+
+Package: mobileterminal
+Version: 286u-7
+Architecture: darwin-arm
+Maintainer: Jay Freeman (saurik) <saurik@saurik.com>
+Installed-Size: 484
+Depends: ncurses
+Filename: debs/mobileterminal_286u-7_darwin-arm.deb
+Size: 259866
+MD5sum: b10b9462b06fae7c1774dc4bdd29129b
+Section: Terminal_Support
+Priority: standard
+Description: local UIKit-based Terminal emulator
+Name: MobileTerminal
+Tag: purpose::uikit, role::enduser
+
+Package: modmyifone
+Version: 0-6
+Architecture: darwin-arm
+Maintainer: Jay Freeman (saurik) <saurik@saurik.com>
+Installed-Size: 56
+Filename: debs/modmyifone_0-6_darwin-arm.deb
+Size: 5432
+MD5sum: 0831b37f93cf938db4621bf797bbe2bc
+Section: Repositories
+Priority: optional
+Homepage: http://www.modmyi.com/
+Description: one of the primary default repositories
+Name: ModMyi.com
+Depiction: http://cydia.saurik.com/info/modmyi.com/
+Tag: purpose::repository, role::enduser
+
+Package: mtr
+Version: 0.73-1
+Architecture: darwin-arm
+Maintainer: Jay Freeman (saurik) <saurik@saurik.com>
+Installed-Size: 244
+Depends: ncurses
+Filename: debs/mtr_0.73-1_darwin-arm.deb
+Size: 78490
+MD5sum: 054c0f24dc06de4ad2b83b5cc911a5ad
+Section: Networking
+Priority: optional
+Homepage: http://www.bitwizard.nl/mtr/
+Description: traceroute "on steroids"
+Name: My TraceRoute
+Author: Matt Kimball <mkimball@xmission.com>
+Tag: purpose::console, role::hacker
+
+Package: nail
+Version: 12.3-6
+Architecture: darwin-arm
+Maintainer: Jay Freeman (saurik) <saurik@saurik.com>
+Installed-Size: 500
+Filename: debs/nail_12.3-6_darwin-arm.deb
+Size: 164748
+MD5sum: 7fd0fa76a9b6e4bf2a6d9bf6f4ad48c9
+Section: Networking
+Priority: important
+Description: modern implementation of mail
+Tag: purpose::cosole, role::hacker
+
+Package: nano
+Version: 2.0.7-11
+Architecture: darwin-arm
+Maintainer: Jay Freeman (saurik) <saurik@saurik.com>
+Installed-Size: 288
+Depends: ncurses
+Filename: debs/nano_2.0.7-11_darwin-arm.deb
+Size: 95192
+MD5sum: 4c09e9e43fc7c7f7fce77a4a78257c43
+Section: Text_Editors
+Priority: standard
+Description: completely free, modern clone of Pico
+Tag: purpose::console, role::hacker
+
+Package: ncftp
+Version: 3.2.1-7
+Architecture: darwin-arm
+Maintainer: Jay Freeman (saurik) <saurik@saurik.com>
+Installed-Size: 1180
+Filename: debs/ncftp_3.2.1-7_darwin-arm.deb
+Size: 568874
+MD5sum: 95f6bef28a7c9fa16666ff8d01479beb
+Section: Networking
+Priority: standard
+Description: the best ftp client known to man
+Tag: purpose::console, role::hacker
+
+Package: ncurses
+Version: 5.6-10
+Architecture: darwin-arm
+Essential: yes
+Maintainer: Jay Freeman (saurik) <saurik@saurik.com>
+Installed-Size: 2820
+Filename: debs/ncurses_5.6-10_darwin-arm.deb
+Size: 794166
+MD5sum: d45d233786df57ecb3acfdebb47580bf
+Section: System
+Priority: required
+Description: feature-complete terminal library
+Name: New Curses
+Tag: purpose::library, role::developer
+
+Package: neon
+Version: 0.26.4-8
+Architecture: darwin-arm
+Maintainer: Jay Freeman (saurik) <saurik@saurik.com>
+Installed-Size: 320
+Depends: expat, openssl
+Filename: debs/neon_0.26.4-8_darwin-arm.deb
+Size: 84138
+MD5sum: 0dd9aa333c2b97c4e2b44221f56da5c3
+Section: Networking
+Priority: standard
+Description: HTTP and WebDAV client library
+Tag: purpose::library, role::developer
+
+Package: netatalk
+Version: 2.0.3-1
+Architecture: darwin-arm
+Maintainer: Jay Freeman (saurik) <saurik@saurik.com>
+Installed-Size: 2168
+Depends: berkeleydb, openssl
+Filename: debs/netatalk_2.0.3-1_darwin-arm.deb
+Size: 761094
+MD5sum: 4c6fb5788038a5ac4888954798d95186
+Section: Networking
+Priority: optional
+Homepage: http://netatalk.sourceforge.net/
+Description: open-source ApplTalk implementation
+Name: Netatalk
+Tag: purpose::console, purpose::daemon, role::enduser
+
+Package: netcat
+Version: 0.7.1-7
+Architecture: darwin-arm
+Maintainer: Jay Freeman (saurik) <saurik@saurik.com>
+Installed-Size: 60
+Filename: debs/netcat_0.7.1-7_darwin-arm.deb
+Size: 19182
+MD5sum: a7fb386f816f1deb4f19f7ceac964d99
+Section: Networking
+Priority: important
+Description: simple socket manipulation tool
+Tag: purpose::console, role::hacker
+
+Package: network-cmds
+Version: 306-6
+Architecture: darwin-arm
+Maintainer: Jay Freeman (saurik) <saurik@saurik.com>
+Installed-Size: 820
+Filename: debs/network-cmds_306-6_darwin-arm.deb
+Size: 240582
+MD5sum: 32b8b3eda9c11116947ef9beb3f09500
+Section: Networking
+Priority: important
+Description: arp, ifconfig, netstat, route, traceroute
+Tag: purpose::console, role::hacker
+
+Package: ngrep
+Version: 1.45-8
+Architecture: darwin-arm
+Maintainer: Jay Freeman (saurik) <saurik@saurik.com>
+Installed-Size: 104
+Depends: libpcap
+Filename: debs/ngrep_1.45-8_darwin-arm.deb
+Size: 26582
+MD5sum: b255488ad0f06ad2dc18fae1963070d0
+Section: Networking
+Priority: standard
+Description: filter network traffic by a filter
+Tag: purpose::console, role::hacker
+
+Package: nmap
+Version: 4.50-11
+Architecture: darwin-arm
+Maintainer: Jay Freeman (saurik) <saurik@saurik.com>
+Installed-Size: 2732
+Depends: libpcap, openssl, pcre
+Filename: debs/nmap_4.50-11_darwin-arm.deb
+Size: 746340
+MD5sum: deb39f8df708b963a428096c619f4c9d
+Section: Networking
+Priority: standard
+Description: analyze and scan remote network hosts
+Name: Nmap
+Tag: purpose::console, role::hacker
+
+Package: nvi
+Version: 1.79-11
+Architecture: darwin-arm
+Maintainer: Jay Freeman (saurik) <saurik@saurik.com>
+Installed-Size: 580
+Depends: ncurses
+Filename: debs/nvi_1.79-11_darwin-arm.deb
+Size: 194290
+MD5sum: 3ebf20b2913dfd34ea801f0f529566e1
+Section: Text_Editors
+Priority: important
+Description: aging re-implementation of vi
+Name: New Vi
+Tag: purpose::console, role::hacker
+
+Package: odcctools
+Version: 253-13
+Architecture: darwin-arm
+Maintainer: Jay Freeman (saurik) <saurik@saurik.com>
+Installed-Size: 5688
+Filename: debs/odcctools_253-13_darwin-arm.deb
+Size: 2126590
+MD5sum: 1c9b5bb299adcff6f8f71673c3c35d26
+Section: Development
+Priority: optional
+Description: linker and assembler for the iPhone
+Name: Darwin CC Tools
+Tag: purpose::console, role::developer
+
+Package: ogg
+Version: 1.1.3-2
+Architecture: darwin-arm
+Maintainer: Jay Freeman (saurik) <saurik@saurik.com>
+Installed-Size: 96
+Filename: debs/ogg_1.1.3-2_darwin-arm.deb
+Size: 14956
+MD5sum: d16bcee5a32b910dbf92d142090be44d
+Section: Multimedia
+Priority: optional
+Description: open multimedia container format
+Name: Ogg
+Tag: purpose::library, role::developer
+
+Package: openntpd
+Version: 4.2-1
+Architecture: darwin-arm
+Maintainer: Jay Freeman (saurik) <saurik@saurik.com>
+Installed-Size: 80
+Filename: debs/openntpd_4.2-1_darwin-arm.deb
+Size: 20874
+MD5sum: e42d9e6f50fbaf3430db93b94e80c3cd
+Section: Networking
+Priority: optional
+Description: designed /specifically/ for OpenBSD
+Name: OpenNTPD
+Tag: purpose::daemon, role::developer
+
+Package: openssh
+Version: 4.7p1-16
+Architecture: darwin-arm
+Maintainer: Jay Freeman (saurik) <saurik@saurik.com>
+Installed-Size: 2188
+Depends: openssl
+Filename: debs/openssh_4.7p1-16_darwin-arm.deb
+Size: 838864
+MD5sum: 3b402cc567a0a5c13b09caf891aa4a4d
+Section: Networking
+Priority: important
+Description: secure remote access between machines
+Name: OpenSSH
+Tag: purpose::daemon, purpose::console, role::enduser
+
+Package: openssl
+Version: 0.9.8g-9
+Architecture: darwin-arm
+Essential: yes
+Maintainer: Jay Freeman (saurik) <saurik@saurik.com>
+Installed-Size: 7224
+Filename: debs/openssl_0.9.8g-9_darwin-arm.deb
+Size: 2550056
+MD5sum: a151c8ada8e81881adecfbf77c0ab1e8
+Section: Security
+Priority: standard
+Description: SSL library and cryptographic tools
+Name: OpenSSL
+Tag: purpose::library, role::developer
+
+Package: p7zip
+Version: 4.57-4
+Architecture: darwin-arm
+Maintainer: Jay Freeman (saurik) <saurik@saurik.com>
+Installed-Size: 4168
+Filename: debs/p7zip_4.57-4_darwin-arm.deb
+Size: 1531036
+MD5sum: d8e4a9f32d4262feb05f8458dac2804f
+Section: Archiving
+Priority: optional
+Description: claims to be a good compressor
+Name: 7-zip (POSIX)
+Tag: purpose::console, role::hacker
+
+Package: patch
+Version: 2.5.4-6
+Architecture: darwin-arm
+Maintainer: Jay Freeman (saurik) <saurik@saurik.com>
+Installed-Size: 124
+Filename: debs/patch_2.5.4-6_darwin-arm.deb
+Size: 53982
+MD5sum: f7e562c8d8f4f0bd1dd20614c7748cde
+Section: Development
+Priority: important
+Description: merge a difference onto a file
+Tag: purpose::console, role::hacker
+
+Package: pcre
+Version: 7.4-7
+Architecture: darwin-arm
+Essential: yes
+Maintainer: Jay Freeman (saurik) <saurik@saurik.com>
+Installed-Size: 404
+Filename: debs/pcre_7.4-7_darwin-arm.deb
+Size: 135670
+MD5sum: ec2f96a6225a85254a017dce96da8725
+Section: Development
+Priority: required
+Description: Perl-compatible regular expressions
+Tag: purpose::library, role::developer
+
+Package: png
+Version: 1.2.24-4
+Architecture: darwin-arm
+Maintainer: Jay Freeman (saurik) <saurik@saurik.com>
+Installed-Size: 688
+Filename: debs/png_1.2.24-4_darwin-arm.deb
+Size: 255590
+MD5sum: 7325e2570ac6d8509d6b80964895e24a
+Section: Multimedia
+Priority: optional
+Description: library for manipulating PNG files
+Tag: purpose::library, role::developer
+
+Package: pthread-stubs
+Version: 0.1-5
+Architecture: darwin-arm
+Maintainer: Jay Freeman (saurik) <saurik@saurik.com>
+Installed-Size: 28
+Filename: debs/pthread-stubs_0.1-5_darwin-arm.deb
+Size: 812
+MD5sum: 841f2d10ad7e96b1c891363d6e66936b
+Section: X_Window
+Priority: optional
+Description: fills in missing pthread prototypes
+Tag: purpose::library, role::developer
+
+Package: pyobjc
+Version: 1946-3
+Architecture: darwin-arm
+Maintainer: Jay Freeman (saurik) <saurik@saurik.com>
+Installed-Size: 3436
+Depends: setuptools
+Filename: debs/pyobjc_1946-3_darwin-arm.deb
+Size: 344962
+MD5sum: 97bcdddcaf3eafbacaf53bacdbacb464
+Section: Scripting
+Priority: optional
+Description: Python/Objective-C connection library
+Name: PyObjC
+Tag: purpose::console, role::developer
+
+Package: python
+Version: 2.5.1-15
+Architecture: darwin-arm
+Maintainer: Jay Freeman (saurik) <saurik@saurik.com>
+Installed-Size: 49600
+Depends: berkeleydb, bzip2, expat, libffi, libxml2, openssl, readline, sqlite3, cydia (>= 1.0.2355-38)
+Filename: debs/python_2.5.1-15_darwin-arm.deb
+Size: 13104104
+MD5sum: 4018b4ad55527ebfa61ed462e43536ca
+Section: Scripting
+Priority: optional
+Description: architectural programming language
+Name: Python
+Tag: purpose::console, role::sysadmn
+
+Package: rdesktop
+Version: 1.5.0-6
+Architecture: darwin-arm
+Maintainer: Jay Freeman (saurik) <saurik@saurik.com>
+Installed-Size: 448
+Depends: openssl, x11, xt
+Filename: debs/rdesktop_1.5.0-6_darwin-arm.deb
+Size: 141684
+MD5sum: 18d38681b45c5ca7ad752bb49165ea07
+Section: Networking
+Priority: optional
+Description: http://www.rdesktop.org/
+Tag: purpose::x, role::developer
+
+Package: readline
+Version: 5.2-7
+Architecture: darwin-arm
+Essential: yes
+Maintainer: Jay Freeman (saurik) <saurik@saurik.com>
+Installed-Size: 360
+Depends: ncurses
+Filename: debs/readline_5.2-7_darwin-arm.deb
+Size: 114660
+MD5sum: 8d80b01a7a5fe30f62472f46d37ea70b
+Section: Development
+Priority: required
+Description: command-line history management
+Tag: purpose::library, role::developer
+
+Package: rhino
+Version: 1.6R7-6
+Architecture: darwin-arm
+Maintainer: Jay Freeman (saurik) <saurik@saurik.com>
+Installed-Size: 824
+Depends: jamvm
+Filename: debs/rhino_1.6R7-6_darwin-arm.deb
+Size: 776162
+MD5sum: 060e971375f94a94a58b87b0917bf35c
+Section: Java
+Priority: optional
+Description: Java implementation of JavaScript
+Name: Rhino
+Tag: purpose::library, role::developer
+
+Package: rlwrap
+Version: 0.29-1
+Architecture: darwin-arm
+Maintainer: Jay Freeman (saurik) <saurik@saurik.com>
+Installed-Size: 104
+Depends: readline
+Filename: debs/rlwrap_0.29-1_darwin-arm.deb
+Size: 28374
+MD5sum: ee194b3dbd7dfde70df1baf5920a6031
+Section: Utilities
+Priority: standard
+Description: provides readline to anything
+Tag: purpose::console, role::hacker
+
+Package: rpl
+Version: 1.4.0-6
+Architecture: darwin-arm
+Maintainer: Jay Freeman (saurik) <saurik@saurik.com>
+Installed-Size: 48
+Filename: debs/rpl_1.4.0-6_darwin-arm.deb
+Size: 11852
+MD5sum: e6f1da449234addb4b9dee53b584a7b8
+Section: Utilities
+Priority: standard
+Description: replace strings within files
+Tag: purpose::console, role::hacker
+
+Package: rsync
+Version: 2.6.9-6
+Architecture: darwin-arm
+Maintainer: Jay Freeman (saurik) <saurik@saurik.com>
+Installed-Size: 424
+Filename: debs/rsync_2.6.9-6_darwin-arm.deb
+Size: 205784
+MD5sum: 1ee76f85d916624626a940fc148424a6
+Section: Networking
+Priority: important
+Description: synchronize files between computers
+Tag: purpose::console, role::hacker
+
+Package: ruby
+Version: 1.8.6-p111-16
+Architecture: darwin-arm
+Maintainer: Jay Freeman (saurik) <saurik@saurik.com>
+Installed-Size: 8984
+Depends: berkeleydb, ncurses, openssl, readline
+Filename: debs/ruby_1.8.6-p111-16_darwin-arm.deb
+Size: 2245840
+MD5sum: 18a0be2aa3d18decdd6c50be95174e81
+Section: Scripting
+Priority: optional
+Description: optimized for developer happiness
+Name: Ruby
+Tag: purpose::console, role::hacker
+
+Package: rzip
+Version: 2.1-6
+Architecture: darwin-arm
+Maintainer: Jay Freeman (saurik) <saurik@saurik.com>
+Installed-Size: 52
+Filename: debs/rzip_2.1-6_darwin-arm.deb
+Size: 14764
+MD5sum: cf94d55ef869a2fbba370acff84d375e
+Section: Archiving
+Priority: standard
+Description: the best compression algorithm
+Tag: purpose::console, role::hacker
+
+Package: saurik
+Version: 0-3
+Architecture: darwin-arm
+Essential: yes
+Maintainer: Jay Freeman (saurik) <saurik@saurik.com>
+Installed-Size: 28
+Filename: debs/saurik_0-3_darwin-arm.deb
+Size: 850
+MD5sum: c21f7e0a6406c23dd4a8296fdee3e6e8
+Section: Repositories
+Priority: required
+Description: Jay Freeman (saurik)'s APT repository
+Name: Saurik's Source
+Tag: purpose::repository, role::enduser
+
+Package: screen
+Version: 4.0.2-4
+Architecture: darwin-arm
+Maintainer: Jay Freeman (saurik) <saurik@saurik.com>
+Installed-Size: 1336
+Depends: libutil, ncurses
+Filename: debs/screen_4.0.2-4_darwin-arm.deb
+Size: 643734
+MD5sum: b8c48997e9cc0823bdf2a1ca4dfc8b0e
+Section: Terminal_Support
+Priority: important
+Description: multiplexes a terminal into many
+Name: Screen
+Tag: purpose::console, role::hacker
+
+Package: sed
+Version: 4.1.5-6
+Architecture: darwin-arm
+Maintainer: Jay Freeman (saurik) <saurik@saurik.com>
+Installed-Size: 180
+Filename: debs/sed_4.1.5-6_darwin-arm.deb
+Size: 85404
+MD5sum: 6c415c7f49fe1fe93abdbf3c47a8a2cf
+Section: Utilities
+Priority: important
+Description: edits streams of text using patterns
+Tag: purpose::console, role::hacker
+
+Package: setuptools
+Version: 0.6c7-4
+Architecture: darwin-arm
+Maintainer: Jay Freeman (saurik) <saurik@saurik.com>
+Installed-Size: 368
+Depends: python
+Filename: debs/setuptools_0.6c7-4_darwin-arm.deb
+Size: 318552
+MD5sum: 6aa8f9aeb4b0bee7d041e85504f0750c
+Section: Packaging
+Priority: optional
+Description: package manager for Python modules
+Name: Setup Tools
+Tag: purpose::library, role::hacker
+
+Package: sgrep
+Version: 1.92a-7
+Architecture: darwin-arm
+Maintainer: Jay Freeman (saurik) <saurik@saurik.com>
+Installed-Size: 200
+Filename: debs/sgrep_1.92a-7_darwin-arm.deb
+Size: 80906
+MD5sum: 2cde492c913f1605241e09cf63caf65d
+Section: Utilities
+Priority: optional
+Description: search patterned data using patterns
+Name: Structured Grep
+Tag: purpose::console, role::hacker
+
+Package: shell-cmds
+Version: 116-7
+Architecture: darwin-arm
+Maintainer: Jay Freeman (saurik) <saurik@saurik.com>
+Installed-Size: 116
+Filename: debs/shell-cmds_116-7_darwin-arm.deb
+Size: 13482
+MD5sum: b617f7022fdfca949dc6170b9e3fe48a
+Section: Administration
+Priority: important
+Description: killall, mktemp, renice, time, which
+Tag: purpose::console, role::hacker
+
+Package: sm
+Version: 1.0.3-6
+Architecture: darwin-arm
+Maintainer: Jay Freeman (saurik) <saurik@saurik.com>
+Installed-Size: 108
+Depends: ice
+Filename: debs/sm_1.0.3-6_darwin-arm.deb
+Size: 20768
+MD5sum: e202a47f80633510d0e1d6c83fed0829
+Section: X_Window
+Priority: optional
+Description: session management library for X
+Name: Session Management
+Tag: purpose::library, role::developer
+
+Package: spidermonkey
+Version: 1.7.0-9
+Architecture: darwin-arm
+Maintainer: Jay Freeman (saurik) <saurik@saurik.com>
+Installed-Size: 2580
+Filename: debs/spidermonkey_1.7.0-9_darwin-arm.deb
+Size: 803626
+MD5sum: 445258fcef6699a8aae2492b318d4345
+Section: Scripting
+Priority: optional
+Description: Mozilla's JavaScript implementation
+Name: SpiderMonkey
+Tag: purpose::library, role::developer
+
+Package: sqlite3
+Version: 3.5.4-10
+Architecture: darwin-arm
+Essential: yes
+Maintainer: Jay Freeman (saurik) <saurik@saurik.com>
+Installed-Size: 1096
+Filename: debs/sqlite3_3.5.4-10_darwin-arm.deb
+Size: 506596
+MD5sum: 1086b15947798d469b7b757c87bff060
+Section: Data_Storage
+Priority: standard
+Description: embeddable database used by iPhone
+Name: SQLite v3
+Tag: purpose::library, role::developer
+
+Package: srelay
+Version: 0.4.6-7
+Architecture: darwin-arm
+Maintainer: Jay Freeman (saurik) <saurik@saurik.com>
+Installed-Size: 68
+Filename: debs/srelay_0.4.6-7_darwin-arm.deb
+Size: 21922
+MD5sum: 81cf93ac3fc41bfe96ebfdd63cda060f
+Section: Networking
+Priority: optional
+Description: simple SOCKS 4/5 proxy server
+Name: SOCKS Relay
+Tag: purpose::daemon, role::hacker
+
+Package: stealthmac
+Version: 0.1-2
+Architecture: darwin-arm
+Maintainer: Chris Baker (extremis) <extremis@exploit.org>
+Installed-Size: 44
+Depends: grep
+Filename: debs/stealthmac_0.1-2_darwin-arm.deb
+Size: 1436
+MD5sum: aa2c95ec96ff2762324939b4a46f17cb
+Section: Security
+Priority: optional
+Description: set arbitrary wireless mac address on boot
+Name: Stealth MAC
+Tag: purpose::console, role::hacker
+
+Package: stunnel
+Version: 3.26-7
+Architecture: darwin-arm
+Maintainer: Jay Freeman (saurik) <saurik@saurik.com>
+Installed-Size: 96
+Depends: openssl
+Filename: debs/stunnel_3.26-7_darwin-arm.deb
+Size: 27062
+MD5sum: a24deded3bccbecbf70d50d468242b0b
+Section: Networking
+Priority: standard
+Description: wraps connections with SSL support
+Tag: purpose::console, purpose::daemon, role::hacker
+
+Package: subversion
+Version: 1.4.6-9
+Architecture: darwin-arm
+Maintainer: Jay Freeman (saurik) <saurik@saurik.com>
+Installed-Size: 2548
+Depends: apr, apr-util, expat, neon
+Filename: debs/subversion_1.4.6-9_darwin-arm.deb
+Size: 788630
+MD5sum: c600a49755acf9c9985f57b5eb73ed15
+Section: Data_Storage
+Priority: standard
+Description: modern version control system
+Name: Subversion
+Tag: purpose::console, role::hacker
+
+Package: sudo
+Version: 1.6.9p12-5
+Architecture: darwin-arm
+Maintainer: Jay Freeman (saurik) <saurik@saurik.com>
+Installed-Size: 292
+Filename: debs/sudo_1.6.9p12-5_darwin-arm.deb
+Size: 111574
+MD5sum: f7588db5bb8ec6847443f58b55ca27b9
+Section: Administration
+Priority: standard
+Description: temporarily assume root priviledges
+Name: Sudo
+Tag: purpose::console, role::hacker
+
+Package: system-cmds
+Version: 431-12
+Architecture: darwin-arm
+Essential: yes
+Maintainer: Jay Freeman (saurik) <saurik@saurik.com>
+Installed-Size: 428
+Depends: libutil
+Filename: debs/system-cmds_431-12_darwin-arm.deb
+Size: 92932
+MD5sum: bbec01650d06994d2e0c3619d2fe5044
+Section: Administration
+Priority: required
+Description: iostat, login, passwd, sync, sysctl
+Tag: purpose::console, role::hacker
+
+Package: tar
+Version: 1.19-8
+Architecture: darwin-arm
+Essential: yes
+Maintainer: Jay Freeman (saurik) <saurik@saurik.com>
+Installed-Size: 464
+Filename: debs/tar_1.19-8_darwin-arm.deb
+Size: 218770
+MD5sum: 3b871718962e5715fc5a508d69e55918
+Section: Archiving
+Priority: required
+Description: tool for making tape archives
+Name: Tape Archive
+Tag: purpose::console, role::hacker
+
+Package: tcpdump
+Version: 3.9.8-9
+Architecture: darwin-arm
+Maintainer: Jay Freeman (saurik) <saurik@saurik.com>
+Installed-Size: 620
+Depends: libpcap, openssl
+Filename: debs/tcpdump_3.9.8-9_darwin-arm.deb
+Size: 302936
+MD5sum: 10a910ce01201cd2010547ac3062ebb4
+Section: Networking
+Priority: standard
+Description: dumps and stores network traffic
+Tag: purpose::console, role::hacker
+
+Package: tcsh
+Version: 6.15.00-2
+Architecture: darwin-arm
+Maintainer: Jay Freeman (saurik) <saurik@saurik.com>
+Installed-Size: 456
+Depends: ncurses
+Filename: debs/tcsh_6.15.00-2_darwin-arm.deb
+Size: 227106
+MD5sum: 135ba5310f3459f89b9e57b60affa37e
+Section: Terminal_Support
+Priority: optional
+Description: enhanced version of the BSD C Shell
+Name: TENEX C Shell
+Tag: purpose::console, role::hacker
+
+Package: tiff
+Version: 3.8.2-5
+Architecture: darwin-arm
+Maintainer: Jay Freeman (saurik) <saurik@saurik.com>
+Installed-Size: 1016
+Filename: debs/tiff_3.8.2-5_darwin-arm.deb
+Size: 318188
+MD5sum: cad0f588cf94b34e090a0f9343a138b5
+Section: Multimedia
+Priority: optional
+Description: Tagged Image File Format library
+Name: TIFF
+Tag: purpose::library, role::developer
+
+Package: top
+Version: 37-8
+Architecture: darwin-arm
+Maintainer: Jay Freeman (saurik) <saurik@saurik.com>
+Installed-Size: 816
+Depends: libutil, ncurses
+Filename: debs/top_37-8_darwin-arm.deb
+Size: 222196
+MD5sum: 2eb0117bb6b2e7c883d84e2ae78f3b82
+Section: Administration
+Priority: important
+Description: at-a-glance process watching tool
+Tag: purpose::console, role::hacker
+
+Package: uicaboodle
+Version: 1.0.2467-12
+Architecture: darwin-arm
+Maintainer: Jay Freeman (saurik) <saurik@saurik.com>
+Installed-Size: 52
+Depends: jocstrap, jvm
+Filename: debs/uicaboodle_1.0.2467-12_darwin-arm.deb
+Size: 6624
+MD5sum: 6bfbff3ce7de0fa55185dfc2de3e8d1b
+Section: Java
+Priority: optional
+Description: iPhone-specific JocStrap extensions
+Name: UICaboodle
+Tag: purpose::library, role::developer
+
+Package: uicaboodle.py
+Version: 1.0.2307-3
+Architecture: darwin-arm
+Maintainer: Jay Freeman (saurik) <saurik@saurik.com>
+Installed-Size: 48
+Depends: pyobjc
+Filename: debs/uicaboodle.py_1.0.2307-3_darwin-arm.deb
+Size: 3878
+MD5sum: 798cba5389a56dd1255f607dd0049eca
+Section: Scripting
+Priority: optional
+Description: iPhone-specific PyObjC extensions
+Name: UICaboodle.py
+Tag: purpose::library, role::developer
+
+Package: unrar
+Version: 3.6.8-6
+Architecture: darwin-arm
+Maintainer: Jay Freeman (saurik) <saurik@saurik.com>
+Installed-Size: 264
+Filename: debs/unrar_3.6.8-6_darwin-arm.deb
+Size: 130816
+MD5sum: 34aa31b48b4d16e43b2fbd2e79ccf5eb
+Section: Archiving
+Priority: optional
+Description: de-compresses files in rar format
+Tag: purpose::console, role::hacker
+
+Package: unzip
+Version: 5.52-6
+Architecture: darwin-arm
+Maintainer: Jay Freeman (saurik) <saurik@saurik.com>
+Installed-Size: 304
+Filename: debs/unzip_5.52-6_darwin-arm.deb
+Size: 141182
+MD5sum: 90e5dda4c3d751799faddeb379a5419e
+Section: Archiving
+Priority: important
+Description: de-compesses files in zip format
+Tag: purpose::console, role::hacker
+
+Package: uuid
+Version: 1.6.0-8
+Architecture: darwin-arm
+Maintainer: Jay Freeman (saurik) <saurik@saurik.com>
+Installed-Size: 140
+Filename: debs/uuid_1.6.0-8_darwin-arm.deb
+Size: 38216
+MD5sum: bb269c50d244356c6c8f4603936b8762
+Section: System
+Priority: important
+Description: universally unique identifiers
+Name: UUID Generator
+Tag: purpose::library, purpose::console, role::developer
+
+Package: vbindiff
+Version: 3.0b1-1
+Architecture: darwin-arm
+Maintainer: Jay Freeman (saurik) <saurik@saurik.com>
+Installed-Size: 68
+Depends: ncurses
+Filename: debs/vbindiff_3.0b1-1_darwin-arm.deb
+Size: 22212
+MD5sum: 12773b27ff9804bd9d15555bd447acc6
+Section: Text_Editors
+Priority: optional
+Description: hex editor and differencing tool
+Name: VBinDiff
+Tag: purpose::console, role::hacker
+
+Package: vfdecrypt
+Version: 0-3
+Architecture: darwin-arm
+Maintainer: Jay Freeman (saurik) <saurik@saurik.com>
+Installed-Size: 40
+Depends: openssl
+Filename: debs/vfdecrypt_0-3_darwin-arm.deb
+Size: 6204
+MD5sum: f430ec294f6b6edbaa52aa9f61b41fd0
+Section: Security
+Priority: optional
+Description: decryption utility for iPhone images
+Name: VFDecrypt
+Tag: purpose::console, role::hacker
+
+Package: vim
+Version: 7.1-10
+Architecture: darwin-arm
+Maintainer: Jay Freeman (saurik) <saurik@saurik.com>
+Installed-Size: 20812
+Depends: ncurses
+Filename: debs/vim_7.1-10_darwin-arm.deb
+Size: 6331502
+MD5sum: 71d7106411f2e0b1b25182ba10f30dfc
+Section: Text_Editors
+Priority: standard
+Description: the best syntax highlighter, ever
+Name: Vi IMproved
+Tag: purpose::console, role::hacker
+
+Package: vorbis
+Version: 1.2.0-2
+Architecture: darwin-arm
+Maintainer: Jay Freeman (saurik) <saurik@saurik.com>
+Installed-Size: 1396
+Depends: ogg
+Filename: debs/vorbis_1.2.0-2_darwin-arm.deb
+Size: 256776
+MD5sum: 239fa7b2e164a6d148d1c894c25426a0
+Section: Multimedia
+Priority: optional
+Description: open audio compression format
+Name: Vorbis
+Tag: purpose::library, role::developer
+
+Package: wget
+Version: 1.11-12
+Architecture: darwin-arm
+Maintainer: Jay Freeman (saurik) <saurik@saurik.com>
+Installed-Size: 288
+Depends: gettext, openssl
+Filename: debs/wget_1.11-12_darwin-arm.deb
+Size: 133700
+MD5sum: 23659eccc065c52246a22605bfa0e753
+Section: Networking
+Priority: important
+Description: simple HTTP file transfer client
+Tag: purpose::console, role::hacker
+
+Package: whois
+Version: 4.7.24-6
+Architecture: darwin-arm
+Maintainer: Jay Freeman (saurik) <saurik@saurik.com>
+Installed-Size: 56
+Filename: debs/whois_4.7.24-6_darwin-arm.deb
+Size: 15276
+MD5sum: fe56387a1cf36e6b90b711de403e55a3
+Section: Networking
+Priority: important
+Description: client for querying whois servers
+Tag: purpose::console, role::hacker
+
+Package: x11
+Version: 1.1.3-5
+Architecture: darwin-arm
+Maintainer: Jay Freeman (saurik) <saurik@saurik.com>
+Installed-Size: 3832
+Depends: inputproto, kbproto, xcb, xextproto, xtrans
+Filename: debs/x11_1.1.3-5_darwin-arm.deb
+Size: 828138
+MD5sum: bd40e9a94e09b4c84fcc1349a281e7bd
+Section: X_Window
+Priority: optional
+Description: core library used by X applications
+Tag: purpose::library, role::developer
+
+Package: x264
+Version: 20080226-2245-4
+Architecture: darwin-arm
+Maintainer: Jay Freeman (saurik) <saurik@saurik.com>
+Installed-Size: 2504
+Filename: debs/x264_20080226-2245-4_darwin-arm.deb
+Size: 1086080
+MD5sum: 875995116f33d645048cceab37c3ef80
+Section: Multimedia
+Priority: optional
+Description: open source implementation of x264
+Tag: purpose::library, role::developer
+
+Package: xau
+Version: 1.0.3-5
+Architecture: darwin-arm
+Maintainer: Jay Freeman (saurik) <saurik@saurik.com>
+Installed-Size: 60
+Depends: xproto
+Filename: debs/xau_1.0.3-5_darwin-arm.deb
+Size: 6580
+MD5sum: cc1db759fb7346ed568629f9fb8b622a
+Section: X_Window
+Priority: optional
+Description: X authetication protocol library
+Tag: purpose::library, role::developer
+
+Package: xcb
+Version: 1.1-5
+Architecture: darwin-arm
+Maintainer: Jay Freeman (saurik) <saurik@saurik.com>
+Installed-Size: 2540
+Depends: pthread-stubs, xau, xcb-proto
+Filename: debs/xcb_1.1-5_darwin-arm.deb
+Size: 194094
+MD5sum: 7269717c0c2dab25d3c6e45acdf59b76
+Section: X_Window
+Priority: optional
+Description: smaller, faster X protocol library
+Tag: purpose::library, role::developer
+
+Package: xcb-proto
+Version: 1.1-5
+Architecture: darwin-arm
+Maintainer: Jay Freeman (saurik) <saurik@saurik.com>
+Installed-Size: 344
+Filename: debs/xcb-proto_1.1-5_darwin-arm.deb
+Size: 34978
+MD5sum: 06ac3a67584f7a2765de631902395e72
+Section: X_Window
+Priority: optional
+Description: prototypes for X client library
+Tag: purpose::library, role::developer
+
+Package: xext
+Version: 1.0.2-5
+Architecture: darwin-arm
+Maintainer: Jay Freeman (saurik) <saurik@saurik.com>
+Installed-Size: 104
+Depends: x11
+Filename: debs/xext_1.0.2-5_darwin-arm.deb
+Size: 25038
+MD5sum: 323ead33c652639d84c7518f78dfab77
+Section: X_Window
+Priority: optional
+Description: helper library for X extensions
+Tag: purpose::library, role::developer
+
+Package: xextproto
+Version: 7.0.2-5
+Architecture: darwin-arm
+Maintainer: Jay Freeman (saurik) <saurik@saurik.com>
+Installed-Size: 304
+Filename: debs/xextproto_7.0.2-5_darwin-arm.deb
+Size: 40488
+MD5sum: 5998730c9441210a8a4d8c077d5b03c0
+Section: X_Window
+Priority: optional
+Description: prototypes for X extensions
+Tag: purpose::library, role::developer
+
+Package: xeyes
+Version: 1.0.1-5
+Architecture: darwin-arm
+Maintainer: Jay Freeman (saurik) <saurik@saurik.com>
+Installed-Size: 36
+Depends: x11, xmu, xt
+Filename: debs/xeyes_1.0.1-5_darwin-arm.deb
+Size: 6324
+MD5sum: b028fcfeb2a8f36a935fa5a96cd6631d
+Section: X_Window
+Priority: optional
+Description: the original desktop spyware
+Tag: purpose::x, role::developer
+
+Package: xi
+Version: 1.1.3-5
+Architecture: darwin-arm
+Maintainer: Jay Freeman (saurik) <saurik@saurik.com>
+Installed-Size: 72
+Depends: x11, xext
+Filename: debs/xi_1.1.3-5_darwin-arm.deb
+Size: 15408
+MD5sum: 0ed38f68376b09c5db937ae7cfc85d64
+Section: X_Window
+Priority: optional
+Description: X input extension library
+Tag: purpose::library, role::developer
+
+Package: xineramaproto
+Version: 1.1.2-5
+Architecture: darwin-arm
+Maintainer: Jay Freeman (saurik) <saurik@saurik.com>
+Installed-Size: 56
+Filename: debs/xineramaproto_1.1.2-5_darwin-arm.deb
+Size: 3372
+MD5sum: 7d2aa44ce56a00ffed02a3a0f716cb4c
+Section: X_Window
+Priority: optional
+Description: protoypes for Xinerama library
+Tag: purpose::library, role::developer
+
+Package: xml2
+Version: 0.2-8
+Architecture: darwin-arm
+Maintainer: Jay Freeman (saurik) <saurik@saurik.com>
+Installed-Size: 68
+Depends: libxml2
+Filename: debs/xml2_0.2-8_darwin-arm.deb
+Size: 8762
+MD5sum: b0ee1c04f01537b96d49dfd26dee8769
+Section: Utilities
+Priority: optional
+Description: simple tools to help grep xml
+Tag: purpose::console, role::hacker
+
+Package: xmu
+Version: 1.0.3-5
+Architecture: darwin-arm
+Maintainer: Jay Freeman (saurik) <saurik@saurik.com>
+Installed-Size: 284
+Depends: xext, xt
+Filename: debs/xmu_1.0.3-5_darwin-arm.deb
+Size: 64594
+MD5sum: d0d421e4ecf2ff9cf7f9ecbf747ac9b3
+Section: X_Window
+Priority: optional
+Description: miscellaneous X utility library
+Tag: purpose::library, role::developer
+
+Package: xproto
+Version: 7.0.10-5
+Architecture: darwin-arm
+Maintainer: Jay Freeman (saurik) <saurik@saurik.com>
+Installed-Size: 444
+Filename: debs/xproto_7.0.10-5_darwin-arm.deb
+Size: 75088
+MD5sum: 2f152bb3b52f2609a4fde2a0176446f5
+Section: X_Window
+Priority: optional
+Description: prototypes for core X libraries
+Tag: purpose::library, role::developer
+
+Package: xt
+Version: 1.0.4-5
+Architecture: darwin-arm
+Maintainer: Jay Freeman (saurik) <saurik@saurik.com>
+Installed-Size: 792
+Depends: sm, x11
+Filename: debs/xt_1.0.4-5_darwin-arm.deb
+Size: 233854
+MD5sum: 77f22df5923d9c62bf00a539580ac6f2
+Section: X_Window
+Priority: optional
+Description: X toolkit intrinsics library
+Tag: purpose::library, role::developer
+
+Package: xtrans
+Version: 1.0.4-5
+Architecture: darwin-arm
+Maintainer: Jay Freeman (saurik) <saurik@saurik.com>
+Installed-Size: 352
+Filename: debs/xtrans_1.0.4-5_darwin-arm.deb
+Size: 57854
+MD5sum: f46e13b88762160dc6d0b5ce028ee268
+Section: X_Window
+Priority: optional
+Description: X transport abstraction library
+Tag: purpose::library, role::developer
+
+Package: zip
+Version: 2.32-6
+Architecture: darwin-arm
+Maintainer: Jay Freeman (saurik) <saurik@saurik.com>
+Installed-Size: 224
+Filename: debs/zip_2.32-6_darwin-arm.deb
+Size: 95586
+MD5sum: c818c82ce9e90f08f86f0c20d4914c32
+Section: Archiving
+Priority: important
+Description: standard Windows compression tool
+Tag: purpose::console, role::hacker
+
+Package: zodttd
+Version: 0-2
+Architecture: darwin-arm
+Maintainer: ZodTTD <zodttd@zodttd.com>
+Installed-Size: 52
+Filename: debs/zodttd_0-2_darwin-arm.deb
+Size: 2362
+MD5sum: ac5c9fdb124a370be3118b54fdd1ce22
+Section: Repositories
+Priority: optional
+Description: ZodTTD's APT repository
+Name: ZodTTD's Source
+Tag: purpose::repository, role::enduser
+
+Package: zsh
+Version: 4.3.5-3
+Architecture: darwin-arm
+Maintainer: Jay Freeman (saurik) <saurik@saurik.com>
+Installed-Size: 6020
+Depends: ncurses
+Filename: debs/zsh_4.3.5-3_darwin-arm.deb
+Size: 1855642
+MD5sum: 53792f149c00797ba687cbfd59d8dd69
+Section: Terminal_Support
+Priority: optional
+Description: a shell with interactive features
+Name: Z Shell
+Tag: purpose::console, role::hacker
+
