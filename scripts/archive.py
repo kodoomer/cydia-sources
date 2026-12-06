@@ -55,7 +55,7 @@ def archive(repo, folder, dist=None, component=None, arch=None, has_icon=False):
     path = get_path(folder, dist, None, None, 'Release')
     if not os.path.exists(path):
         release = debian_repo.release(repo, dist)
-        with open(path, 'w') as file:
+        with open(path, 'w', encoding='utf-8') as file:
             file.write(release)
             
     if has_icon:
@@ -68,10 +68,10 @@ def archive(repo, folder, dist=None, component=None, arch=None, has_icon=False):
     path = get_path(folder, dist, component, arch, 'Packages')
     if not os.path.exists(path):
         packages = debian_repo.packages(repo, dist, component, arch)
-        with open(path, 'w') as file:
+        with open(path, 'w', encoding='utf-8') as file:
             file.write(packages) 
     else:
-        with open(path, 'r') as file:
+        with open(path, 'r', encoding='utf-8') as file:
             packages = file.read()
         
     packages = list(map(debian_repo.parse, packages.split('\n\n')))
