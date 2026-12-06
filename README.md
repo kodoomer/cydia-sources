@@ -2,8 +2,8 @@
 Archive/backup of popular iOS Cydia sources/their archives. \
 Originaly made for access to Cydia sources with connectivity issues on GitHub. (mirror)
 
-To add a source: add URL `https://kodoomer.github.io/cydia-sources-backup/<SOURCE>` \
-ex. `https://kodoomer.github.io/cydia-sources-backup/apt.saurik.com`
+To add a source: add URL `https://kodoomer.github.io/cydia-sources/<SOURCE>` \
+ex. `https://kodoomer.github.io/cydia-sources/apt.saurik.com`
 
 Currently available:
 - apt.saurik.com
