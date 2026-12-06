@@ -17,7 +17,7 @@ def fetch(url):
     ]:
         print('trying', url + ext)
         r = requests.get(url + ext)
-        if r.status_code == 404 or r.headers['Content-Type'] == 'text/html':
+        if r.status_code == 404 or r.headers.get('Content-Type', None) == 'text/html':
             continue
         r = dec(r.content)
         return r.decode(errors='replace')
