@@ -19,3 +19,5 @@ Currently archiving:
 - modmyi.saurik.com (stable main)
 
 Some files have been modified to fix compatibility.
+
+If you're having SSL problems you can install `*.github.io` [here](/github-io.pem)
